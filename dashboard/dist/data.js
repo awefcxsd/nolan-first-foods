@@ -4,7 +4,7 @@ window.FEEDING_DATA = {
   "actualStartDate": "2026-10-21",
   "baselineReportedAt": "2026-10-29",
   "firstLogDate": "2026-10-21",
-  "asOf": "2026-11-27",
+  "asOf": "2026-11-30",
   "logDates": [
     "2026-10-21",
     "2026-10-22",
@@ -32,7 +32,9 @@ window.FEEDING_DATA = {
     "2026-11-20",
     "2026-11-21",
     "2026-11-22",
-    "2026-11-27"
+    "2026-11-27",
+    "2026-11-29",
+    "2026-11-30"
   ],
   "categoryOrder": [
     "蛋白質",
@@ -332,7 +334,7 @@ window.FEEDING_DATA = {
       "daysAtLeast": 10,
       "hasUndatedHistory": false,
       "consecutiveDays": 3,
-      "score": 2.5210084033613445,
+      "score": 2.52,
       "feedbackDays": 2,
       "evidence": [
         {
@@ -658,7 +660,7 @@ window.FEEDING_DATA = {
       "baseline": false,
       "confirmationDate": "2026-11-02",
       "tolerance": "已確認耐受（家庭觀察）",
-      "note": "家長確認先前耐受。11/02 首次嘗試，11/03 少量、一點點；11/16、11/20、11/21 再次吃，共 5 天實吃紀錄，最長連續 2 天。11/16、11/20、11/21 份量、質地與反應未提供；品牌、完整配料及是否含鐵待補。",
+      "note": "家長確認先前耐受。11/02 首次嘗試，11/03 少量、一點點；11/16、11/20、11/21、11/30 再次吃，共 6 天實吃紀錄，最長連續 2 天。11/16、11/20、11/21 份量、質地與反應未提供；品牌、完整配料及是否含鐵待補。 11/30 的份量、質地與反應未提供。",
       "entries": [
         {
           "foodId": "oats",
@@ -728,6 +730,18 @@ window.FEEDING_DATA = {
           "reaction": "未提供",
           "score": null,
           "evidence": []
+        },
+        {
+          "foodId": "oats",
+          "date": "2026-11-30",
+          "ingredients": "燕麥（其他配料未提供）",
+          "texture": "未提供",
+          "textureGroup": "未記錄",
+          "amount": "已吃，份量未提供",
+          "interest": "未提供",
+          "reaction": "未提供",
+          "score": null,
+          "evidence": []
         }
       ],
       "dates": [
@@ -735,10 +749,11 @@ window.FEEDING_DATA = {
         "2026-11-03",
         "2026-11-16",
         "2026-11-20",
-        "2026-11-21"
+        "2026-11-21",
+        "2026-11-30"
       ],
-      "observedDays": 5,
-      "daysAtLeast": 5,
+      "observedDays": 6,
+      "daysAtLeast": 6,
       "hasUndatedHistory": false,
       "consecutiveDays": 2,
       "score": 5,
@@ -764,7 +779,7 @@ window.FEEDING_DATA = {
       ],
       "latest": {
         "foodId": "oats",
-        "date": "2026-11-21",
+        "date": "2026-11-30",
         "ingredients": "燕麥（其他配料未提供）",
         "texture": "未提供",
         "textureGroup": "未記錄",
@@ -961,7 +976,7 @@ window.FEEDING_DATA = {
       "baseline": false,
       "firstTriedDate": "2026-11-11",
       "tolerance": "已嘗試，觀察中",
-      "note": "11/11 首次記錄，是否更早吃過待補。11/12、11/13、11/17、11/22 再次吃，共 5 天，最長連續 3 天；份量、質地與反應未提供。",
+      "note": "11/11 首次記錄，是否更早吃過待補。11/12、11/13、11/17、11/22 再次吃，共 6 天，最長連續 3 天；份量、質地與反應未提供。 11/29 再次吃。11/29 餐後一陣子有水便和嘔吐，原因及與個別食材的關聯未確認。",
       "entries": [
         {
           "foodId": "egg",
@@ -1022,6 +1037,18 @@ window.FEEDING_DATA = {
           "reaction": "未提供",
           "score": null,
           "evidence": []
+        },
+        {
+          "foodId": "egg",
+          "date": "2026-11-29",
+          "ingredients": "蛋（其他配料未提供）",
+          "texture": "未提供",
+          "textureGroup": "未記錄",
+          "amount": "已吃，份量未提供",
+          "interest": "未提供",
+          "reaction": "見餐後整體觀察；個別食材關聯未確認",
+          "score": null,
+          "evidence": []
         }
       ],
       "dates": [
@@ -1029,10 +1056,11 @@ window.FEEDING_DATA = {
         "2026-11-12",
         "2026-11-13",
         "2026-11-17",
-        "2026-11-22"
+        "2026-11-22",
+        "2026-11-29"
       ],
-      "observedDays": 5,
-      "daysAtLeast": 5,
+      "observedDays": 6,
+      "daysAtLeast": 6,
       "hasUndatedHistory": false,
       "consecutiveDays": 3,
       "score": null,
@@ -1043,13 +1071,13 @@ window.FEEDING_DATA = {
       ],
       "latest": {
         "foodId": "egg",
-        "date": "2026-11-22",
+        "date": "2026-11-29",
         "ingredients": "蛋（其他配料未提供）",
         "texture": "未提供",
         "textureGroup": "未記錄",
         "amount": "已吃，份量未提供",
         "interest": "未提供",
-        "reaction": "未提供",
+        "reaction": "見餐後整體觀察；個別食材關聯未確認",
         "score": null,
         "evidence": []
       },
@@ -1124,7 +1152,7 @@ window.FEEDING_DATA = {
       "daysAtLeast": 3,
       "hasUndatedHistory": false,
       "consecutiveDays": 2,
-      "score": -3.066666666666667,
+      "score": -3.0617283950617282,
       "feedbackDays": 2,
       "evidence": [
         {
@@ -1182,7 +1210,7 @@ window.FEEDING_DATA = {
       "baseline": false,
       "firstTriedDate": "2026-11-19",
       "tolerance": "已嘗試，觀察中",
-      "note": "11/19 首次記錄，是否更早吃過待補。11/20–11/22 再次吃，共連續 4 天。11/21 超愛吃，一直張嘴要再吃。11/22 再次吃，份量、質地與反應未提供。 先前份量、質地與身體反應未提供。",
+      "note": "11/19 首次記錄，是否更早吃過待補。11/20–11/22 再次吃，共連續 4 天。11/21 超愛吃，一直張嘴要再吃。11/22 再次吃，份量、質地與反應未提供。 先前份量、質地與身體反應未提供。 11/29 再次吃。11/29 餐後一陣子有水便和嘔吐，原因及與個別食材的關聯未確認。",
       "entries": [
         {
           "foodId": "carrot",
@@ -1231,16 +1259,29 @@ window.FEEDING_DATA = {
           "reaction": "未提供",
           "score": null,
           "evidence": []
+        },
+        {
+          "foodId": "carrot",
+          "date": "2026-11-29",
+          "ingredients": "胡蘿蔔（其他配料未提供）",
+          "texture": "未提供",
+          "textureGroup": "未記錄",
+          "amount": "已吃，份量未提供",
+          "interest": "未提供",
+          "reaction": "見餐後整體觀察；個別食材關聯未確認",
+          "score": null,
+          "evidence": []
         }
       ],
       "dates": [
         "2026-11-19",
         "2026-11-20",
         "2026-11-21",
-        "2026-11-22"
+        "2026-11-22",
+        "2026-11-29"
       ],
-      "observedDays": 4,
-      "daysAtLeast": 4,
+      "observedDays": 5,
+      "daysAtLeast": 5,
       "hasUndatedHistory": false,
       "consecutiveDays": 4,
       "score": null,
@@ -1251,13 +1292,13 @@ window.FEEDING_DATA = {
       ],
       "latest": {
         "foodId": "carrot",
-        "date": "2026-11-22",
-        "ingredients": "紅蘿蔔（其他配料未提供）",
+        "date": "2026-11-29",
+        "ingredients": "胡蘿蔔（其他配料未提供）",
         "texture": "未提供",
         "textureGroup": "未記錄",
         "amount": "已吃，份量未提供",
         "interest": "未提供",
-        "reaction": "未提供",
+        "reaction": "見餐後整體觀察；個別食材關聯未確認",
         "score": null,
         "evidence": []
       },
@@ -1274,7 +1315,7 @@ window.FEEDING_DATA = {
       "baseline": false,
       "firstTriedDate": "2026-11-27",
       "tolerance": "已嘗試，觀察中",
-      "note": "11/27 首次記錄；做法、份量、質地與反應未提供，是否更早吃過待補。",
+      "note": "11/27 首次記錄；做法、份量、質地與反應未提供，是否更早吃過待補。 11/29 再次吃。11/29 餐後一陣子有水便和嘔吐，原因及與個別食材的關聯未確認。",
       "entries": [
         {
           "foodId": "peanut",
@@ -1287,10 +1328,76 @@ window.FEEDING_DATA = {
           "reaction": "未提供",
           "score": null,
           "evidence": []
+        },
+        {
+          "foodId": "peanut",
+          "date": "2026-11-29",
+          "ingredients": "花生（其他配料未提供）",
+          "texture": "未提供",
+          "textureGroup": "未記錄",
+          "amount": "已吃，份量未提供",
+          "interest": "未提供",
+          "reaction": "見餐後整體觀察；個別食材關聯未確認",
+          "score": null,
+          "evidence": []
         }
       ],
       "dates": [
-        "2026-11-27"
+        "2026-11-27",
+        "2026-11-29"
+      ],
+      "observedDays": 2,
+      "daysAtLeast": 2,
+      "hasUndatedHistory": false,
+      "consecutiveDays": 1,
+      "score": null,
+      "feedbackDays": 0,
+      "evidence": [],
+      "textures": [
+        "未記錄"
+      ],
+      "latest": {
+        "foodId": "peanut",
+        "date": "2026-11-29",
+        "ingredients": "花生（其他配料未提供）",
+        "texture": "未提供",
+        "textureGroup": "未記錄",
+        "amount": "已吃，份量未提供",
+        "interest": "未提供",
+        "reaction": "見餐後整體觀察；個別食材關聯未確認",
+        "score": null,
+        "evidence": []
+      },
+      "attention": false
+    },
+    {
+      "id": "yogurt",
+      "name": "優格",
+      "icon": "🥛",
+      "category": "乳品",
+      "aliases": [
+        "優格"
+      ],
+      "baseline": false,
+      "firstTriedDate": "2026-11-30",
+      "tolerance": "已嘗試，觀察中",
+      "note": "11/30 首次記錄。品牌、成分、份量、質地與反應未提供。",
+      "entries": [
+        {
+          "foodId": "yogurt",
+          "date": "2026-11-30",
+          "ingredients": "優格（其他配料未提供）",
+          "texture": "未提供",
+          "textureGroup": "未記錄",
+          "amount": "已吃，份量未提供",
+          "interest": "未提供",
+          "reaction": "未提供",
+          "score": null,
+          "evidence": []
+        }
+      ],
+      "dates": [
+        "2026-11-30"
       ],
       "observedDays": 1,
       "daysAtLeast": 1,
@@ -1303,9 +1410,9 @@ window.FEEDING_DATA = {
         "未記錄"
       ],
       "latest": {
-        "foodId": "peanut",
-        "date": "2026-11-27",
-        "ingredients": "花生（做法及其他配料未提供）",
+        "foodId": "yogurt",
+        "date": "2026-11-30",
+        "ingredients": "優格（其他配料未提供）",
         "texture": "未提供",
         "textureGroup": "未記錄",
         "amount": "已吃，份量未提供",
@@ -1942,6 +2049,66 @@ window.FEEDING_DATA = {
       "reaction": "未提供",
       "score": null,
       "evidence": []
+    },
+    {
+      "foodId": "egg",
+      "date": "2026-11-29",
+      "ingredients": "蛋（其他配料未提供）",
+      "texture": "未提供",
+      "textureGroup": "未記錄",
+      "amount": "已吃，份量未提供",
+      "interest": "未提供",
+      "reaction": "見餐後整體觀察；個別食材關聯未確認",
+      "score": null,
+      "evidence": []
+    },
+    {
+      "foodId": "carrot",
+      "date": "2026-11-29",
+      "ingredients": "胡蘿蔔（其他配料未提供）",
+      "texture": "未提供",
+      "textureGroup": "未記錄",
+      "amount": "已吃，份量未提供",
+      "interest": "未提供",
+      "reaction": "見餐後整體觀察；個別食材關聯未確認",
+      "score": null,
+      "evidence": []
+    },
+    {
+      "foodId": "peanut",
+      "date": "2026-11-29",
+      "ingredients": "花生（其他配料未提供）",
+      "texture": "未提供",
+      "textureGroup": "未記錄",
+      "amount": "已吃，份量未提供",
+      "interest": "未提供",
+      "reaction": "見餐後整體觀察；個別食材關聯未確認",
+      "score": null,
+      "evidence": []
+    },
+    {
+      "foodId": "yogurt",
+      "date": "2026-11-30",
+      "ingredients": "優格（其他配料未提供）",
+      "texture": "未提供",
+      "textureGroup": "未記錄",
+      "amount": "已吃，份量未提供",
+      "interest": "未提供",
+      "reaction": "未提供",
+      "score": null,
+      "evidence": []
+    },
+    {
+      "foodId": "oats",
+      "date": "2026-11-30",
+      "ingredients": "燕麥（其他配料未提供）",
+      "texture": "未提供",
+      "textureGroup": "未記錄",
+      "amount": "已吃，份量未提供",
+      "interest": "未提供",
+      "reaction": "未提供",
+      "score": null,
+      "evidence": []
     }
   ],
   "allergies": {
@@ -1956,7 +2123,7 @@ window.FEEDING_DATA = {
   "planning": {
     "start": "2026-10-21",
     "end": "2027-05-21",
-    "referenceDate": "2026-11-27",
+    "referenceDate": "2026-11-30",
     "checkedDate": "2026-11-02",
     "scheduleStart": "2026-10-30",
     "readinessConfirmed": false,
