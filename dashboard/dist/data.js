@@ -32,6 +32,8 @@ window.FEEDING_DATA = {
     "2026-11-20",
     "2026-11-21",
     "2026-11-22",
+    "2026-11-23",
+    "2026-11-25",
     "2026-11-27",
     "2026-11-29",
     "2026-11-30"
@@ -976,7 +978,7 @@ window.FEEDING_DATA = {
       "baseline": false,
       "firstTriedDate": "2026-11-11",
       "tolerance": "已嘗試，觀察中",
-      "note": "11/11 首次記錄，是否更早吃過待補。11/12、11/13、11/17、11/22 再次吃，共 6 天，最長連續 3 天；份量、質地與反應未提供。 11/29 再次吃。11/29 餐後一陣子有水便和嘔吐，原因及與個別食材的關聯未確認。",
+      "note": "11/11 首次記錄，是否更早吃過待補。11/12、11/13、11/17、11/22 再次吃，共 7 天，最長連續 3 天；份量、質地與反應未提供。 11/29 再次吃。11/29 餐後一陣子有水便和嘔吐，原因及與個別食材的關聯未確認。 11/23 吃蛋泥，份量與反應未提供。",
       "entries": [
         {
           "foodId": "egg",
@@ -1040,6 +1042,18 @@ window.FEEDING_DATA = {
         },
         {
           "foodId": "egg",
+          "date": "2026-11-23",
+          "ingredients": "蛋（其他配料未提供）",
+          "texture": "蛋泥",
+          "textureGroup": "泥狀",
+          "amount": "已吃，份量未提供",
+          "interest": "未提供",
+          "reaction": "未提供",
+          "score": null,
+          "evidence": []
+        },
+        {
+          "foodId": "egg",
           "date": "2026-11-29",
           "ingredients": "蛋（其他配料未提供）",
           "texture": "未提供",
@@ -1057,17 +1071,19 @@ window.FEEDING_DATA = {
         "2026-11-13",
         "2026-11-17",
         "2026-11-22",
+        "2026-11-23",
         "2026-11-29"
       ],
-      "observedDays": 6,
-      "daysAtLeast": 6,
+      "observedDays": 7,
+      "daysAtLeast": 7,
       "hasUndatedHistory": false,
       "consecutiveDays": 3,
       "score": null,
       "feedbackDays": 0,
       "evidence": [],
       "textures": [
-        "未記錄"
+        "未記錄",
+        "泥狀"
       ],
       "latest": {
         "foodId": "egg",
@@ -1210,7 +1226,7 @@ window.FEEDING_DATA = {
       "baseline": false,
       "firstTriedDate": "2026-11-19",
       "tolerance": "已嘗試，觀察中",
-      "note": "11/19 首次記錄，是否更早吃過待補。11/20–11/22 再次吃，共連續 4 天。11/21 超愛吃，一直張嘴要再吃。11/22 再次吃，份量、質地與反應未提供。 先前份量、質地與身體反應未提供。 11/29 再次吃。11/29 餐後一陣子有水便和嘔吐，原因及與個別食材的關聯未確認。",
+      "note": "11/19 首次記錄，是否更早吃過待補。11/20–11/22 再次吃，共連續 4 天。11/21 超愛吃，一直張嘴要再吃。11/22 再次吃，份量、質地與反應未提供。 先前份量、質地與身體反應未提供。 11/29 再次吃。11/29 餐後一陣子有水便和嘔吐，原因及與個別食材的關聯未確認。 11/25 吃紅蘿蔔泥，份量與反應未提供；共 6 天，最長連續 4 天。",
       "entries": [
         {
           "foodId": "carrot",
@@ -1262,6 +1278,18 @@ window.FEEDING_DATA = {
         },
         {
           "foodId": "carrot",
+          "date": "2026-11-25",
+          "ingredients": "紅蘿蔔（其他配料未提供）",
+          "texture": "紅蘿蔔泥",
+          "textureGroup": "泥狀",
+          "amount": "已吃，份量未提供",
+          "interest": "未提供",
+          "reaction": "未提供",
+          "score": null,
+          "evidence": []
+        },
+        {
+          "foodId": "carrot",
           "date": "2026-11-29",
           "ingredients": "胡蘿蔔（其他配料未提供）",
           "texture": "未提供",
@@ -1278,17 +1306,19 @@ window.FEEDING_DATA = {
         "2026-11-20",
         "2026-11-21",
         "2026-11-22",
+        "2026-11-25",
         "2026-11-29"
       ],
-      "observedDays": 5,
-      "daysAtLeast": 5,
+      "observedDays": 6,
+      "daysAtLeast": 6,
       "hasUndatedHistory": false,
       "consecutiveDays": 4,
       "score": null,
       "feedbackDays": 0,
       "evidence": [],
       "textures": [
-        "未記錄"
+        "未記錄",
+        "泥狀"
       ],
       "latest": {
         "foodId": "carrot",
@@ -1415,6 +1445,72 @@ window.FEEDING_DATA = {
         "ingredients": "優格（其他配料未提供）",
         "texture": "未提供",
         "textureGroup": "未記錄",
+        "amount": "已吃，份量未提供",
+        "interest": "未提供",
+        "reaction": "未提供",
+        "score": null,
+        "evidence": []
+      },
+      "attention": false
+    },
+    {
+      "id": "chicken",
+      "name": "雞肉",
+      "icon": "🍗",
+      "category": "蛋白質",
+      "aliases": [
+        "雞肉"
+      ],
+      "baseline": false,
+      "firstTriedDate": "2026-11-23",
+      "tolerance": "已嘗試，觀察中",
+      "note": "11/23 首次記錄，11/25 再次吃，共 2 天，最長連續 1 天。兩次均為雞肉泥，份量與反應未提供。",
+      "entries": [
+        {
+          "foodId": "chicken",
+          "date": "2026-11-23",
+          "ingredients": "雞肉（其他配料未提供）",
+          "texture": "雞肉泥",
+          "textureGroup": "泥狀",
+          "amount": "已吃，份量未提供",
+          "interest": "未提供",
+          "reaction": "未提供",
+          "score": null,
+          "evidence": []
+        },
+        {
+          "foodId": "chicken",
+          "date": "2026-11-25",
+          "ingredients": "雞肉（其他配料未提供）",
+          "texture": "雞肉泥",
+          "textureGroup": "泥狀",
+          "amount": "已吃，份量未提供",
+          "interest": "未提供",
+          "reaction": "未提供",
+          "score": null,
+          "evidence": []
+        }
+      ],
+      "dates": [
+        "2026-11-23",
+        "2026-11-25"
+      ],
+      "observedDays": 2,
+      "daysAtLeast": 2,
+      "hasUndatedHistory": false,
+      "consecutiveDays": 1,
+      "score": null,
+      "feedbackDays": 0,
+      "evidence": [],
+      "textures": [
+        "泥狀"
+      ],
+      "latest": {
+        "foodId": "chicken",
+        "date": "2026-11-25",
+        "ingredients": "雞肉（其他配料未提供）",
+        "texture": "雞肉泥",
+        "textureGroup": "泥狀",
         "amount": "已吃，份量未提供",
         "interest": "未提供",
         "reaction": "未提供",
@@ -2015,6 +2111,54 @@ window.FEEDING_DATA = {
       ]
     },
     {
+      "foodId": "chicken",
+      "date": "2026-11-23",
+      "ingredients": "雞肉（其他配料未提供）",
+      "texture": "雞肉泥",
+      "textureGroup": "泥狀",
+      "amount": "已吃，份量未提供",
+      "interest": "未提供",
+      "reaction": "未提供",
+      "score": null,
+      "evidence": []
+    },
+    {
+      "foodId": "egg",
+      "date": "2026-11-23",
+      "ingredients": "蛋（其他配料未提供）",
+      "texture": "蛋泥",
+      "textureGroup": "泥狀",
+      "amount": "已吃，份量未提供",
+      "interest": "未提供",
+      "reaction": "未提供",
+      "score": null,
+      "evidence": []
+    },
+    {
+      "foodId": "chicken",
+      "date": "2026-11-25",
+      "ingredients": "雞肉（其他配料未提供）",
+      "texture": "雞肉泥",
+      "textureGroup": "泥狀",
+      "amount": "已吃，份量未提供",
+      "interest": "未提供",
+      "reaction": "未提供",
+      "score": null,
+      "evidence": []
+    },
+    {
+      "foodId": "carrot",
+      "date": "2026-11-25",
+      "ingredients": "紅蘿蔔（其他配料未提供）",
+      "texture": "紅蘿蔔泥",
+      "textureGroup": "泥狀",
+      "amount": "已吃，份量未提供",
+      "interest": "未提供",
+      "reaction": "未提供",
+      "score": null,
+      "evidence": []
+    },
+    {
       "foodId": "peanut",
       "date": "2026-11-27",
       "ingredients": "花生（做法及其他配料未提供）",
@@ -2123,7 +2267,7 @@ window.FEEDING_DATA = {
   "planning": {
     "start": "2026-10-21",
     "end": "2027-05-21",
-    "referenceDate": "2026-11-30",
+    "referenceDate": "2026-12-01",
     "checkedDate": "2026-11-02",
     "scheduleStart": "2026-10-30",
     "readinessConfirmed": false,
