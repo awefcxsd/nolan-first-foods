@@ -4,7 +4,7 @@ window.FEEDING_DATA = {
   "actualStartDate": "2026-10-21",
   "baselineReportedAt": "2026-10-29",
   "firstLogDate": "2026-10-21",
-  "asOf": "2026-11-30",
+  "asOf": "2026-12-01",
   "logDates": [
     "2026-10-21",
     "2026-10-22",
@@ -36,7 +36,8 @@ window.FEEDING_DATA = {
     "2026-11-25",
     "2026-11-27",
     "2026-11-29",
-    "2026-11-30"
+    "2026-11-30",
+    "2026-12-01"
   ],
   "categoryOrder": [
     "蛋白質",
@@ -336,7 +337,7 @@ window.FEEDING_DATA = {
       "daysAtLeast": 10,
       "hasUndatedHistory": false,
       "consecutiveDays": 3,
-      "score": 2.52,
+      "score": 2.5196850393700787,
       "feedbackDays": 2,
       "evidence": [
         {
@@ -978,7 +979,7 @@ window.FEEDING_DATA = {
       "baseline": false,
       "firstTriedDate": "2026-11-11",
       "tolerance": "已嘗試，觀察中",
-      "note": "11/11 首次記錄，是否更早吃過待補。11/12、11/13、11/17、11/22 再次吃，共 7 天，最長連續 3 天；份量、質地與反應未提供。 11/29 再次吃。11/29 餐後一陣子有水便和嘔吐，原因及與個別食材的關聯未確認。 11/23 吃蛋泥，份量與反應未提供。",
+      "note": "11/11 首次記錄，是否更早吃過待補。11/12、11/13、11/17、11/22 再次吃，共 8 天，最長連續 3 天；份量、質地與反應未提供。 11/29 再次吃。11/29 餐後一陣子有水便和嘔吐，原因及與個別食材的關聯未確認。 11/23 吃蛋泥，份量與反應未提供。 12/01 家長回報 Nolan 不太喜歡蛋和紅蘿蔔泥的搭配。",
       "entries": [
         {
           "foodId": "egg",
@@ -1063,6 +1064,18 @@ window.FEEDING_DATA = {
           "reaction": "見餐後整體觀察；個別食材關聯未確認",
           "score": null,
           "evidence": []
+        },
+        {
+          "foodId": "egg",
+          "date": "2026-12-01",
+          "ingredients": "蛋（其他配料未提供）",
+          "texture": "蛋紅蘿蔔泥",
+          "textureGroup": "泥狀",
+          "amount": "已吃，份量未提供",
+          "interest": "見搭配觀察",
+          "reaction": "未提供",
+          "score": null,
+          "evidence": []
         }
       ],
       "dates": [
@@ -1072,10 +1085,11 @@ window.FEEDING_DATA = {
         "2026-11-17",
         "2026-11-22",
         "2026-11-23",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-12-01"
       ],
-      "observedDays": 7,
-      "daysAtLeast": 7,
+      "observedDays": 8,
+      "daysAtLeast": 8,
       "hasUndatedHistory": false,
       "consecutiveDays": 3,
       "score": null,
@@ -1087,13 +1101,13 @@ window.FEEDING_DATA = {
       ],
       "latest": {
         "foodId": "egg",
-        "date": "2026-11-29",
+        "date": "2026-12-01",
         "ingredients": "蛋（其他配料未提供）",
-        "texture": "未提供",
-        "textureGroup": "未記錄",
+        "texture": "蛋紅蘿蔔泥",
+        "textureGroup": "泥狀",
         "amount": "已吃，份量未提供",
-        "interest": "未提供",
-        "reaction": "見餐後整體觀察；個別食材關聯未確認",
+        "interest": "見搭配觀察",
+        "reaction": "未提供",
         "score": null,
         "evidence": []
       },
@@ -1168,7 +1182,7 @@ window.FEEDING_DATA = {
       "daysAtLeast": 3,
       "hasUndatedHistory": false,
       "consecutiveDays": 2,
-      "score": -3.0617283950617282,
+      "score": -3.0602409638554215,
       "feedbackDays": 2,
       "evidence": [
         {
@@ -1226,7 +1240,7 @@ window.FEEDING_DATA = {
       "baseline": false,
       "firstTriedDate": "2026-11-19",
       "tolerance": "已嘗試，觀察中",
-      "note": "11/19 首次記錄，是否更早吃過待補。11/20–11/22 再次吃，共連續 4 天。11/21 超愛吃，一直張嘴要再吃。11/22 再次吃，份量、質地與反應未提供。 先前份量、質地與身體反應未提供。 11/29 再次吃。11/29 餐後一陣子有水便和嘔吐，原因及與個別食材的關聯未確認。 11/25 吃紅蘿蔔泥，份量與反應未提供；共 6 天，最長連續 4 天。",
+      "note": "11/19 首次記錄，是否更早吃過待補。11/20–11/22 再次吃，共連續 4 天。11/21 超愛吃，一直張嘴要再吃。11/22 再次吃，份量、質地與反應未提供。 先前份量、質地與身體反應未提供。 11/29 再次吃。11/29 餐後一陣子有水便和嘔吐，原因及與個別食材的關聯未確認。 11/25 吃紅蘿蔔泥，份量與反應未提供；共 7 天，最長連續 4 天。 12/01 家長回報 Nolan 不太喜歡蛋和紅蘿蔔泥的搭配。",
       "entries": [
         {
           "foodId": "carrot",
@@ -1299,6 +1313,18 @@ window.FEEDING_DATA = {
           "reaction": "見餐後整體觀察；個別食材關聯未確認",
           "score": null,
           "evidence": []
+        },
+        {
+          "foodId": "carrot",
+          "date": "2026-12-01",
+          "ingredients": "紅蘿蔔（其他配料未提供）",
+          "texture": "蛋紅蘿蔔泥",
+          "textureGroup": "泥狀",
+          "amount": "已吃，份量未提供",
+          "interest": "見搭配觀察",
+          "reaction": "未提供",
+          "score": null,
+          "evidence": []
         }
       ],
       "dates": [
@@ -1307,10 +1333,11 @@ window.FEEDING_DATA = {
         "2026-11-21",
         "2026-11-22",
         "2026-11-25",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-12-01"
       ],
-      "observedDays": 6,
-      "daysAtLeast": 6,
+      "observedDays": 7,
+      "daysAtLeast": 7,
       "hasUndatedHistory": false,
       "consecutiveDays": 4,
       "score": null,
@@ -1322,13 +1349,13 @@ window.FEEDING_DATA = {
       ],
       "latest": {
         "foodId": "carrot",
-        "date": "2026-11-29",
-        "ingredients": "胡蘿蔔（其他配料未提供）",
-        "texture": "未提供",
-        "textureGroup": "未記錄",
+        "date": "2026-12-01",
+        "ingredients": "紅蘿蔔（其他配料未提供）",
+        "texture": "蛋紅蘿蔔泥",
+        "textureGroup": "泥狀",
         "amount": "已吃，份量未提供",
-        "interest": "未提供",
-        "reaction": "見餐後整體觀察；個別食材關聯未確認",
+        "interest": "見搭配觀察",
+        "reaction": "未提供",
         "score": null,
         "evidence": []
       },
@@ -1411,7 +1438,7 @@ window.FEEDING_DATA = {
       "baseline": false,
       "firstTriedDate": "2026-11-30",
       "tolerance": "已嘗試，觀察中",
-      "note": "11/30 首次記錄。品牌、成分、份量、質地與反應未提供。",
+      "note": "11/30 首次記錄，12/01 再次吃，連續 2 天。品牌、成分、份量、質地與反應未提供。",
       "entries": [
         {
           "foodId": "yogurt",
@@ -1424,15 +1451,28 @@ window.FEEDING_DATA = {
           "reaction": "未提供",
           "score": null,
           "evidence": []
+        },
+        {
+          "foodId": "yogurt",
+          "date": "2026-12-01",
+          "ingredients": "優格（其他配料未提供）",
+          "texture": "未提供",
+          "textureGroup": "未記錄",
+          "amount": "已吃，份量未提供",
+          "interest": "未提供",
+          "reaction": "未提供",
+          "score": null,
+          "evidence": []
         }
       ],
       "dates": [
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-01"
       ],
-      "observedDays": 1,
-      "daysAtLeast": 1,
+      "observedDays": 2,
+      "daysAtLeast": 2,
       "hasUndatedHistory": false,
-      "consecutiveDays": 1,
+      "consecutiveDays": 2,
       "score": null,
       "feedbackDays": 0,
       "evidence": [],
@@ -1441,7 +1481,7 @@ window.FEEDING_DATA = {
       ],
       "latest": {
         "foodId": "yogurt",
-        "date": "2026-11-30",
+        "date": "2026-12-01",
         "ingredients": "優格（其他配料未提供）",
         "texture": "未提供",
         "textureGroup": "未記錄",
@@ -2250,6 +2290,42 @@ window.FEEDING_DATA = {
       "textureGroup": "未記錄",
       "amount": "已吃，份量未提供",
       "interest": "未提供",
+      "reaction": "未提供",
+      "score": null,
+      "evidence": []
+    },
+    {
+      "foodId": "yogurt",
+      "date": "2026-12-01",
+      "ingredients": "優格（其他配料未提供）",
+      "texture": "未提供",
+      "textureGroup": "未記錄",
+      "amount": "已吃，份量未提供",
+      "interest": "未提供",
+      "reaction": "未提供",
+      "score": null,
+      "evidence": []
+    },
+    {
+      "foodId": "egg",
+      "date": "2026-12-01",
+      "ingredients": "蛋（其他配料未提供）",
+      "texture": "蛋紅蘿蔔泥",
+      "textureGroup": "泥狀",
+      "amount": "已吃，份量未提供",
+      "interest": "見搭配觀察",
+      "reaction": "未提供",
+      "score": null,
+      "evidence": []
+    },
+    {
+      "foodId": "carrot",
+      "date": "2026-12-01",
+      "ingredients": "紅蘿蔔（其他配料未提供）",
+      "texture": "蛋紅蘿蔔泥",
+      "textureGroup": "泥狀",
+      "amount": "已吃，份量未提供",
+      "interest": "見搭配觀察",
       "reaction": "未提供",
       "score": null,
       "evidence": []
