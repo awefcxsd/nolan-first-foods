@@ -48,6 +48,8 @@ assert.equal(data.foods.find(f=>f.id==='pumpkin').observedDays,10);
 assert.equal(data.foods.find(f=>f.id==='pumpkin').consecutiveDays,3);
 assert.equal(data.foods.find(f=>f.id==='oats').consecutiveDays,2);
 assert.equal(data.foods.find(f=>f.id==='oats').observedDays,7);
+assert.equal(data.foods.find(f=>f.id==='peanut').observedDays,3);
+assert.equal(data.foods.find(f=>f.id==='yogurt').consecutiveDays,3);
 assert.equal(data.foods.find(f=>f.id==='oats').textures[0],'未記錄','不依食物名稱推測質地');
 assert.equal(data.foods.find(f=>f.id==='sweet-potato').attention,true);
 assert.equal(data.foods.find(f=>f.id==='rice').score,1);

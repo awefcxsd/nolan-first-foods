@@ -750,18 +750,6 @@ window.FEEDING_DATA = {
         {
           "foodId": "oats",
           "date": "2026-12-02",
-          "ingredients": "花生（花生粉拌燕麥，產品成分未提供）",
-          "texture": "未提供",
-          "textureGroup": "未記錄",
-          "amount": "已吃，份量未提供",
-          "interest": "見搭配觀察",
-          "reaction": "未提供",
-          "score": null,
-          "evidence": []
-        },
-        {
-          "foodId": "oats",
-          "date": "2026-12-02",
           "ingredients": "燕麥（拌花生粉，產品成分未提供）",
           "texture": "未提供",
           "textureGroup": "未記錄",
@@ -1423,14 +1411,27 @@ window.FEEDING_DATA = {
           "reaction": "見餐後整體觀察；個別食材關聯未確認",
           "score": null,
           "evidence": []
+        },
+        {
+          "foodId": "peanut",
+          "date": "2026-12-02",
+          "ingredients": "花生（花生粉，產品成分未提供）",
+          "texture": "未提供",
+          "textureGroup": "未記錄",
+          "amount": "已吃，份量未提供",
+          "interest": "見搭配觀察",
+          "reaction": "未提供",
+          "score": null,
+          "evidence": []
         }
       ],
       "dates": [
         "2026-11-27",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-12-02"
       ],
-      "observedDays": 2,
-      "daysAtLeast": 2,
+      "observedDays": 3,
+      "daysAtLeast": 3,
       "hasUndatedHistory": false,
       "consecutiveDays": 1,
       "score": null,
@@ -1441,13 +1442,13 @@ window.FEEDING_DATA = {
       ],
       "latest": {
         "foodId": "peanut",
-        "date": "2026-11-29",
-        "ingredients": "花生（其他配料未提供）",
+        "date": "2026-12-02",
+        "ingredients": "花生（花生粉，產品成分未提供）",
         "texture": "未提供",
         "textureGroup": "未記錄",
         "amount": "已吃，份量未提供",
-        "interest": "未提供",
-        "reaction": "見餐後整體觀察；個別食材關聯未確認",
+        "interest": "見搭配觀察",
+        "reaction": "未提供",
         "score": null,
         "evidence": []
       },
@@ -2370,9 +2371,9 @@ window.FEEDING_DATA = {
       "evidence": []
     },
     {
-      "foodId": "oats",
+      "foodId": "peanut",
       "date": "2026-12-02",
-      "ingredients": "花生（花生粉拌燕麥，產品成分未提供）",
+      "ingredients": "花生（花生粉，產品成分未提供）",
       "texture": "未提供",
       "textureGroup": "未記錄",
       "amount": "已吃，份量未提供",
