@@ -4,7 +4,7 @@
   "actualStartDate": "2026-10-21",
   "baselineReportedAt": "2026-10-29",
   "firstLogDate": "2026-10-21",
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-04",
   "logDates": [
     "2026-10-21",
     "2026-10-22",
@@ -38,7 +38,9 @@
     "2026-11-29",
     "2026-11-30",
     "2026-12-01",
-    "2026-12-02"
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04"
   ],
   "categoryOrder": [
     "蛋白質",
@@ -185,7 +187,7 @@
       "confirmedConsecutiveDays": 3,
       "confirmationDate": "2026-11-02",
       "tolerance": "已確認耐受（家庭觀察）",
-      "note": "10/24–10/26 連續三天吃南瓜，整段回顧不錯；10/31 細泥吃得挺好；11/03 少量、一點點，反應未提供；11/05 無特別反應；11/06、11/11、11/15、11/27 再次吃，共有 10 天實吃紀錄。11/05–11/06、11/11、11/15、11/27 份量與質地未提供，11/06、11/11、11/15、11/27 反應未提供。",
+      "note": "10/24–10/26 連續三天吃南瓜，整段回顧不錯；10/31 細泥吃得挺好；11/03 少量、一點點，反應未提供；11/05 無特別反應；11/06、11/11、11/15、11/27 再次吃，共有 10 天實吃紀錄。11/05–11/06、11/11、11/15、11/27 份量與質地未提供，11/06、11/11、11/15、11/27 反應未提供。 12/03 吃少量牛肉加南瓜，個別份量未提供。",
       "entries": [
         {
           "foodId": "pumpkin",
@@ -320,6 +322,18 @@
           "reaction": "未提供",
           "score": null,
           "evidence": []
+        },
+        {
+          "foodId": "pumpkin",
+          "date": "2026-12-03",
+          "ingredients": "南瓜（其他配料未提供）",
+          "texture": "未提供",
+          "textureGroup": "未記錄",
+          "amount": "少量（牛肉加南瓜合計描述，各自份量未提供）",
+          "interest": "未提供",
+          "reaction": "未提供",
+          "score": null,
+          "evidence": []
         }
       ],
       "dates": [
@@ -332,13 +346,14 @@
         "2026-11-06",
         "2026-11-11",
         "2026-11-15",
-        "2026-11-27"
+        "2026-11-27",
+        "2026-12-03"
       ],
-      "observedDays": 10,
-      "daysAtLeast": 10,
+      "observedDays": 11,
+      "daysAtLeast": 11,
       "hasUndatedHistory": false,
       "consecutiveDays": 3,
-      "score": 2.5193798449612403,
+      "score": 2.518796992481203,
       "feedbackDays": 2,
       "evidence": [
         {
@@ -372,11 +387,11 @@
       ],
       "latest": {
         "foodId": "pumpkin",
-        "date": "2026-11-27",
+        "date": "2026-12-03",
         "ingredients": "南瓜（其他配料未提供）",
         "texture": "未提供",
         "textureGroup": "未記錄",
-        "amount": "已吃，份量未提供",
+        "amount": "少量（牛肉加南瓜合計描述，各自份量未提供）",
         "interest": "未提供",
         "reaction": "未提供",
         "score": null,
@@ -664,7 +679,7 @@
       "baseline": false,
       "confirmationDate": "2026-11-02",
       "tolerance": "已確認耐受（家庭觀察）",
-      "note": "家長確認先前耐受。11/02 首次嘗試，11/03 少量、一點點；11/16、11/20、11/21、11/30 再次吃，共 6 天實吃紀錄，最長連續 2 天。11/16、11/20、11/21 份量、質地與反應未提供；品牌、完整配料及是否含鐵待補。 11/30 的份量、質地與反應未提供。",
+      "note": "家長確認先前耐受。11/02 首次嘗試，11/03 少量、一點點；11/16、11/20、11/21、11/30 再次吃，共 6 天實吃紀錄，最長連續 2 天。11/16、11/20、11/21 份量、質地與反應未提供；品牌、完整配料及是否含鐵待補。 11/30 的份量、質地與反應未提供。 12/03、12/04 再次吃，份量、質地與反應未提供。",
       "entries": [
         {
           "foodId": "oats",
@@ -758,6 +773,30 @@
           "reaction": "未提供",
           "score": null,
           "evidence": []
+        },
+        {
+          "foodId": "oats",
+          "date": "2026-12-03",
+          "ingredients": "燕麥（其他配料未提供）",
+          "texture": "未提供",
+          "textureGroup": "未記錄",
+          "amount": "已吃，份量未提供",
+          "interest": "未提供",
+          "reaction": "未提供",
+          "score": null,
+          "evidence": []
+        },
+        {
+          "foodId": "oats",
+          "date": "2026-12-04",
+          "ingredients": "燕麥（其他配料未提供）",
+          "texture": "未提供",
+          "textureGroup": "未記錄",
+          "amount": "已吃，份量未提供",
+          "interest": "未提供",
+          "reaction": "未提供",
+          "score": null,
+          "evidence": []
         }
       ],
       "dates": [
@@ -767,12 +806,14 @@
         "2026-11-20",
         "2026-11-21",
         "2026-11-30",
-        "2026-12-02"
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04"
       ],
-      "observedDays": 7,
-      "daysAtLeast": 7,
+      "observedDays": 9,
+      "daysAtLeast": 9,
       "hasUndatedHistory": false,
-      "consecutiveDays": 2,
+      "consecutiveDays": 3,
       "score": 5,
       "feedbackDays": 1,
       "evidence": [
@@ -796,12 +837,12 @@
       ],
       "latest": {
         "foodId": "oats",
-        "date": "2026-12-02",
-        "ingredients": "燕麥（拌花生粉，產品成分未提供）",
+        "date": "2026-12-04",
+        "ingredients": "燕麥（其他配料未提供）",
         "texture": "未提供",
         "textureGroup": "未記錄",
         "amount": "已吃，份量未提供",
-        "interest": "見搭配觀察",
+        "interest": "未提供",
         "reaction": "未提供",
         "score": null,
         "evidence": []
@@ -819,7 +860,7 @@
       "baseline": false,
       "firstTriedDate": "2026-11-05",
       "tolerance": "已嘗試，觀察中",
-      "note": "11/05 首次記錄，是否更早吃過待補。11/05 家長回報無特別反應；11/06、11/27 再次吃，反應未提供；共 3 天實吃紀錄，最長連續 2 天（11/05–11/06）。份量、質地與觀察時間未提供。",
+      "note": "11/05 首次記錄，是否更早吃過待補。11/05 家長回報無特別反應；11/06、11/27 再次吃，反應未提供；共 4 天實吃紀錄，最長連續 2 天（11/05–11/06）。份量、質地與觀察時間未提供。 12/03 吃少量牛肉加南瓜，個別份量未提供。",
       "entries": [
         {
           "foodId": "beef",
@@ -856,15 +897,28 @@
           "reaction": "未提供",
           "score": null,
           "evidence": []
+        },
+        {
+          "foodId": "beef",
+          "date": "2026-12-03",
+          "ingredients": "牛肉（其他配料未提供）",
+          "texture": "未提供",
+          "textureGroup": "未記錄",
+          "amount": "少量（牛肉加南瓜合計描述，各自份量未提供）",
+          "interest": "未提供",
+          "reaction": "未提供",
+          "score": null,
+          "evidence": []
         }
       ],
       "dates": [
         "2026-11-05",
         "2026-11-06",
-        "2026-11-27"
+        "2026-11-27",
+        "2026-12-03"
       ],
-      "observedDays": 3,
-      "daysAtLeast": 3,
+      "observedDays": 4,
+      "daysAtLeast": 4,
       "hasUndatedHistory": false,
       "consecutiveDays": 2,
       "score": null,
@@ -875,11 +929,11 @@
       ],
       "latest": {
         "foodId": "beef",
-        "date": "2026-11-27",
+        "date": "2026-12-03",
         "ingredients": "牛肉（其他配料未提供）",
         "texture": "未提供",
         "textureGroup": "未記錄",
-        "amount": "已吃，份量未提供",
+        "amount": "少量（牛肉加南瓜合計描述，各自份量未提供）",
         "interest": "未提供",
         "reaction": "未提供",
         "score": null,
@@ -993,7 +1047,7 @@
       "baseline": false,
       "firstTriedDate": "2026-11-11",
       "tolerance": "已嘗試，觀察中",
-      "note": "11/11 首次記錄，是否更早吃過待補。11/12、11/13、11/17、11/22 再次吃，共 8 天，最長連續 3 天；份量、質地與反應未提供。 11/29 再次吃。11/29 餐後一陣子有水便和嘔吐，原因及與個別食材的關聯未確認。 11/23 吃蛋泥，份量與反應未提供。 12/01 家長回報 Nolan 不太喜歡蛋和紅蘿蔔泥的搭配。",
+      "note": "11/11 首次記錄，是否更早吃過待補。11/12、11/13、11/17、11/22 再次吃，共 10 天，最長連續 3 天；份量、質地與反應未提供。 11/29 再次吃。11/29 餐後一陣子有水便和嘔吐，原因及與個別食材的關聯未確認。 11/23 吃蛋泥，份量與反應未提供。 12/01 家長回報 Nolan 不太喜歡蛋和紅蘿蔔泥的搭配。 12/03 吃少量蛋和紅蘿蔔，12/04 吃新鮮蛋泥。",
       "entries": [
         {
           "foodId": "egg",
@@ -1090,6 +1144,30 @@
           "reaction": "未提供",
           "score": null,
           "evidence": []
+        },
+        {
+          "foodId": "egg",
+          "date": "2026-12-03",
+          "ingredients": "蛋（其他配料未提供）",
+          "texture": "未提供",
+          "textureGroup": "未記錄",
+          "amount": "少量（蛋和紅蘿蔔合計描述，各自份量未提供）",
+          "interest": "未提供",
+          "reaction": "未提供",
+          "score": null,
+          "evidence": []
+        },
+        {
+          "foodId": "egg",
+          "date": "2026-12-04",
+          "ingredients": "蛋（其他配料未提供）",
+          "texture": "新鮮蛋泥",
+          "textureGroup": "泥狀",
+          "amount": "已吃，份量未提供",
+          "interest": "未提供",
+          "reaction": "未提供",
+          "score": null,
+          "evidence": []
         }
       ],
       "dates": [
@@ -1100,10 +1178,12 @@
         "2026-11-22",
         "2026-11-23",
         "2026-11-29",
-        "2026-12-01"
+        "2026-12-01",
+        "2026-12-03",
+        "2026-12-04"
       ],
-      "observedDays": 8,
-      "daysAtLeast": 8,
+      "observedDays": 10,
+      "daysAtLeast": 10,
       "hasUndatedHistory": false,
       "consecutiveDays": 3,
       "score": null,
@@ -1115,12 +1195,12 @@
       ],
       "latest": {
         "foodId": "egg",
-        "date": "2026-12-01",
+        "date": "2026-12-04",
         "ingredients": "蛋（其他配料未提供）",
-        "texture": "蛋紅蘿蔔泥",
+        "texture": "新鮮蛋泥",
         "textureGroup": "泥狀",
         "amount": "已吃，份量未提供",
-        "interest": "見搭配觀察",
+        "interest": "未提供",
         "reaction": "未提供",
         "score": null,
         "evidence": []
@@ -1196,7 +1276,7 @@
       "daysAtLeast": 3,
       "hasUndatedHistory": false,
       "consecutiveDays": 2,
-      "score": -3.058823529411765,
+      "score": -3.0561797752808992,
       "feedbackDays": 2,
       "evidence": [
         {
@@ -1254,7 +1334,7 @@
       "baseline": false,
       "firstTriedDate": "2026-11-19",
       "tolerance": "已嘗試，觀察中",
-      "note": "11/19 首次記錄，是否更早吃過待補。11/20–11/22 再次吃，共連續 4 天。11/21 超愛吃，一直張嘴要再吃。11/22 再次吃，份量、質地與反應未提供。 先前份量、質地與身體反應未提供。 11/29 再次吃。11/29 餐後一陣子有水便和嘔吐，原因及與個別食材的關聯未確認。 11/25 吃紅蘿蔔泥，份量與反應未提供；共 7 天，最長連續 4 天。 12/01 家長回報 Nolan 不太喜歡蛋和紅蘿蔔泥的搭配。",
+      "note": "11/19 首次記錄，是否更早吃過待補。11/20–11/22 再次吃，共連續 4 天。11/21 超愛吃，一直張嘴要再吃。11/22 再次吃，份量、質地與反應未提供。 先前份量、質地與身體反應未提供。 11/29 再次吃。11/29 餐後一陣子有水便和嘔吐，原因及與個別食材的關聯未確認。 11/25 吃紅蘿蔔泥，份量與反應未提供；共 9 天，最長連續 4 天。 12/01 家長回報 Nolan 不太喜歡蛋和紅蘿蔔泥的搭配。 12/03 吃少量蛋和紅蘿蔔，12/04 吃紅蘿蔔泥。",
       "entries": [
         {
           "foodId": "carrot",
@@ -1339,6 +1419,30 @@
           "reaction": "未提供",
           "score": null,
           "evidence": []
+        },
+        {
+          "foodId": "carrot",
+          "date": "2026-12-03",
+          "ingredients": "紅蘿蔔（其他配料未提供）",
+          "texture": "未提供",
+          "textureGroup": "未記錄",
+          "amount": "少量（蛋和紅蘿蔔合計描述，各自份量未提供）",
+          "interest": "未提供",
+          "reaction": "未提供",
+          "score": null,
+          "evidence": []
+        },
+        {
+          "foodId": "carrot",
+          "date": "2026-12-04",
+          "ingredients": "紅蘿蔔（其他配料未提供）",
+          "texture": "紅蘿蔔泥",
+          "textureGroup": "泥狀",
+          "amount": "已吃，份量未提供",
+          "interest": "未提供",
+          "reaction": "未提供",
+          "score": null,
+          "evidence": []
         }
       ],
       "dates": [
@@ -1348,10 +1452,12 @@
         "2026-11-22",
         "2026-11-25",
         "2026-11-29",
-        "2026-12-01"
+        "2026-12-01",
+        "2026-12-03",
+        "2026-12-04"
       ],
-      "observedDays": 7,
-      "daysAtLeast": 7,
+      "observedDays": 9,
+      "daysAtLeast": 9,
       "hasUndatedHistory": false,
       "consecutiveDays": 4,
       "score": null,
@@ -1363,12 +1469,12 @@
       ],
       "latest": {
         "foodId": "carrot",
-        "date": "2026-12-01",
+        "date": "2026-12-04",
         "ingredients": "紅蘿蔔（其他配料未提供）",
-        "texture": "蛋紅蘿蔔泥",
+        "texture": "紅蘿蔔泥",
         "textureGroup": "泥狀",
         "amount": "已吃，份量未提供",
-        "interest": "見搭配觀察",
+        "interest": "未提供",
         "reaction": "未提供",
         "score": null,
         "evidence": []
@@ -1591,6 +1697,72 @@
         "ingredients": "雞肉（其他配料未提供）",
         "texture": "雞肉泥",
         "textureGroup": "泥狀",
+        "amount": "已吃，份量未提供",
+        "interest": "未提供",
+        "reaction": "未提供",
+        "score": null,
+        "evidence": []
+      },
+      "attention": false
+    },
+    {
+      "id": "wheat",
+      "name": "小麥",
+      "icon": "🌾",
+      "category": "碳水",
+      "aliases": [
+        "小麥"
+      ],
+      "baseline": false,
+      "firstTriedDate": "2026-12-03",
+      "tolerance": "已嘗試，觀察中",
+      "note": "12/03 首次記錄，12/04 再次吃。兩天皆吃小麥麵，完整成分、質地、份量與反應未提供。",
+      "entries": [
+        {
+          "foodId": "wheat",
+          "date": "2026-12-03",
+          "ingredients": "小麥麵（其他配料未提供）",
+          "texture": "未提供",
+          "textureGroup": "未記錄",
+          "amount": "已吃，份量未提供",
+          "interest": "未提供",
+          "reaction": "未提供",
+          "score": null,
+          "evidence": []
+        },
+        {
+          "foodId": "wheat",
+          "date": "2026-12-04",
+          "ingredients": "小麥麵（其他配料未提供）",
+          "texture": "未提供",
+          "textureGroup": "未記錄",
+          "amount": "已吃，份量未提供",
+          "interest": "未提供",
+          "reaction": "未提供",
+          "score": null,
+          "evidence": []
+        }
+      ],
+      "dates": [
+        "2026-12-03",
+        "2026-12-04"
+      ],
+      "observedDays": 2,
+      "daysAtLeast": 2,
+      "hasUndatedHistory": false,
+      "consecutiveDays": 2,
+      "score": null,
+      "feedbackDays": 0,
+      "evidence": [],
+      "textures": [
+        "未記錄"
+      ],
+      "latest": {
+        "foodId": "wheat",
+        "date": "2026-12-04",
+        "ingredients": "小麥麵（其他配料未提供）",
+        "texture": "未提供",
+        "textureGroup": "未記錄",
         "amount": "已吃，份量未提供",
         "interest": "未提供",
         "reaction": "未提供",
@@ -2405,6 +2577,126 @@
       "reaction": "未提供",
       "score": null,
       "evidence": []
+    },
+    {
+      "foodId": "wheat",
+      "date": "2026-12-03",
+      "ingredients": "小麥麵（其他配料未提供）",
+      "texture": "未提供",
+      "textureGroup": "未記錄",
+      "amount": "已吃，份量未提供",
+      "interest": "未提供",
+      "reaction": "未提供",
+      "score": null,
+      "evidence": []
+    },
+    {
+      "foodId": "oats",
+      "date": "2026-12-03",
+      "ingredients": "燕麥（其他配料未提供）",
+      "texture": "未提供",
+      "textureGroup": "未記錄",
+      "amount": "已吃，份量未提供",
+      "interest": "未提供",
+      "reaction": "未提供",
+      "score": null,
+      "evidence": []
+    },
+    {
+      "foodId": "egg",
+      "date": "2026-12-03",
+      "ingredients": "蛋（其他配料未提供）",
+      "texture": "未提供",
+      "textureGroup": "未記錄",
+      "amount": "少量（蛋和紅蘿蔔合計描述，各自份量未提供）",
+      "interest": "未提供",
+      "reaction": "未提供",
+      "score": null,
+      "evidence": []
+    },
+    {
+      "foodId": "carrot",
+      "date": "2026-12-03",
+      "ingredients": "紅蘿蔔（其他配料未提供）",
+      "texture": "未提供",
+      "textureGroup": "未記錄",
+      "amount": "少量（蛋和紅蘿蔔合計描述，各自份量未提供）",
+      "interest": "未提供",
+      "reaction": "未提供",
+      "score": null,
+      "evidence": []
+    },
+    {
+      "foodId": "beef",
+      "date": "2026-12-03",
+      "ingredients": "牛肉（其他配料未提供）",
+      "texture": "未提供",
+      "textureGroup": "未記錄",
+      "amount": "少量（牛肉加南瓜合計描述，各自份量未提供）",
+      "interest": "未提供",
+      "reaction": "未提供",
+      "score": null,
+      "evidence": []
+    },
+    {
+      "foodId": "pumpkin",
+      "date": "2026-12-03",
+      "ingredients": "南瓜（其他配料未提供）",
+      "texture": "未提供",
+      "textureGroup": "未記錄",
+      "amount": "少量（牛肉加南瓜合計描述，各自份量未提供）",
+      "interest": "未提供",
+      "reaction": "未提供",
+      "score": null,
+      "evidence": []
+    },
+    {
+      "foodId": "wheat",
+      "date": "2026-12-04",
+      "ingredients": "小麥麵（其他配料未提供）",
+      "texture": "未提供",
+      "textureGroup": "未記錄",
+      "amount": "已吃，份量未提供",
+      "interest": "未提供",
+      "reaction": "未提供",
+      "score": null,
+      "evidence": []
+    },
+    {
+      "foodId": "oats",
+      "date": "2026-12-04",
+      "ingredients": "燕麥（其他配料未提供）",
+      "texture": "未提供",
+      "textureGroup": "未記錄",
+      "amount": "已吃，份量未提供",
+      "interest": "未提供",
+      "reaction": "未提供",
+      "score": null,
+      "evidence": []
+    },
+    {
+      "foodId": "egg",
+      "date": "2026-12-04",
+      "ingredients": "蛋（其他配料未提供）",
+      "texture": "新鮮蛋泥",
+      "textureGroup": "泥狀",
+      "amount": "已吃，份量未提供",
+      "interest": "未提供",
+      "reaction": "未提供",
+      "score": null,
+      "evidence": []
+    },
+    {
+      "foodId": "carrot",
+      "date": "2026-12-04",
+      "ingredients": "紅蘿蔔（其他配料未提供）",
+      "texture": "紅蘿蔔泥",
+      "textureGroup": "泥狀",
+      "amount": "已吃，份量未提供",
+      "interest": "未提供",
+      "reaction": "未提供",
+      "score": null,
+      "evidence": []
     }
   ],
   "allergies": {
@@ -2419,7 +2711,7 @@
   "planning": {
     "start": "2026-10-21",
     "end": "2027-05-21",
-    "referenceDate": "2026-12-02",
+    "referenceDate": "2026-12-05",
     "checkedDate": "2026-11-02",
     "scheduleStart": "2026-10-30",
     "readinessConfirmed": false,
