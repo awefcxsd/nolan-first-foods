@@ -4,7 +4,7 @@ window.FEEDING_DATA = {
   "actualStartDate": "2026-10-21",
   "baselineReportedAt": "2026-10-29",
   "firstLogDate": "2026-10-21",
-  "asOf": "2026-12-04",
+  "asOf": "2026-12-05",
   "logDates": [
     "2026-10-21",
     "2026-10-22",
@@ -40,7 +40,8 @@ window.FEEDING_DATA = {
     "2026-12-01",
     "2026-12-02",
     "2026-12-03",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-05"
   ],
   "categoryOrder": [
     "蛋白質",
@@ -187,7 +188,7 @@ window.FEEDING_DATA = {
       "confirmedConsecutiveDays": 3,
       "confirmationDate": "2026-11-02",
       "tolerance": "已確認耐受（家庭觀察）",
-      "note": "10/24–10/26 連續三天吃南瓜，整段回顧不錯；10/31 細泥吃得挺好；11/03 少量、一點點，反應未提供；11/05 無特別反應；11/06、11/11、11/15、11/27 再次吃，共有 10 天實吃紀錄。11/05–11/06、11/11、11/15、11/27 份量與質地未提供，11/06、11/11、11/15、11/27 反應未提供。 12/03 吃少量牛肉加南瓜，個別份量未提供。",
+      "note": "10/24–10/26 連續三天吃南瓜，整段回顧不錯；10/31 細泥吃得挺好；11/03 少量、一點點，反應未提供；11/05 無特別反應；11/06、11/11、11/15、11/27 再次吃。11/05–11/06、11/11、11/15、11/27 份量與質地未提供，11/06、11/11、11/15、11/27 反應未提供。 12/03 吃少量牛肉加南瓜，個別份量未提供。 12/05 再次吃南瓜，共 12 天實吃紀錄。",
       "entries": [
         {
           "foodId": "pumpkin",
@@ -334,6 +335,18 @@ window.FEEDING_DATA = {
           "reaction": "未提供",
           "score": null,
           "evidence": []
+        },
+        {
+          "foodId": "pumpkin",
+          "date": "2026-12-05",
+          "ingredients": "南瓜（其他配料未提供）",
+          "texture": "未提供",
+          "textureGroup": "未記錄",
+          "amount": "已吃，份量未提供",
+          "interest": "未提供",
+          "reaction": "未提供",
+          "score": null,
+          "evidence": []
         }
       ],
       "dates": [
@@ -347,13 +360,14 @@ window.FEEDING_DATA = {
         "2026-11-11",
         "2026-11-15",
         "2026-11-27",
-        "2026-12-03"
+        "2026-12-03",
+        "2026-12-05"
       ],
-      "observedDays": 11,
-      "daysAtLeast": 11,
+      "observedDays": 12,
+      "daysAtLeast": 12,
       "hasUndatedHistory": false,
       "consecutiveDays": 3,
-      "score": 2.518796992481203,
+      "score": 2.5185185185185186,
       "feedbackDays": 2,
       "evidence": [
         {
@@ -387,11 +401,11 @@ window.FEEDING_DATA = {
       ],
       "latest": {
         "foodId": "pumpkin",
-        "date": "2026-12-03",
+        "date": "2026-12-05",
         "ingredients": "南瓜（其他配料未提供）",
         "texture": "未提供",
         "textureGroup": "未記錄",
-        "amount": "少量（牛肉加南瓜合計描述，各自份量未提供）",
+        "amount": "已吃，份量未提供",
         "interest": "未提供",
         "reaction": "未提供",
         "score": null,
@@ -614,7 +628,7 @@ window.FEEDING_DATA = {
       "daysAtLeast": 2,
       "hasUndatedHistory": false,
       "consecutiveDays": 2,
-      "score": 5,
+      "score": 5.000000000000001,
       "feedbackDays": 1,
       "evidence": [
         {
@@ -860,7 +874,7 @@ window.FEEDING_DATA = {
       "baseline": false,
       "firstTriedDate": "2026-11-05",
       "tolerance": "已嘗試，觀察中",
-      "note": "11/05 首次記錄，是否更早吃過待補。11/05 家長回報無特別反應；11/06、11/27 再次吃，反應未提供；共 4 天實吃紀錄，最長連續 2 天（11/05–11/06）。份量、質地與觀察時間未提供。 12/03 吃少量牛肉加南瓜，個別份量未提供。",
+      "note": "11/05 首次記錄，是否更早吃過待補。11/05 家長回報無特別反應；11/06、11/27 再次吃，反應未提供；共 5 天實吃紀錄，最長連續 2 天（11/05–11/06）。份量、質地與觀察時間未提供。 12/03 吃少量牛肉加南瓜，個別份量未提供。 12/05 再次吃牛肉，份量、質地與反應未提供。",
       "entries": [
         {
           "foodId": "beef",
@@ -909,16 +923,29 @@ window.FEEDING_DATA = {
           "reaction": "未提供",
           "score": null,
           "evidence": []
+        },
+        {
+          "foodId": "beef",
+          "date": "2026-12-05",
+          "ingredients": "牛肉（其他配料未提供）",
+          "texture": "未提供",
+          "textureGroup": "未記錄",
+          "amount": "已吃，份量未提供",
+          "interest": "未提供",
+          "reaction": "未提供",
+          "score": null,
+          "evidence": []
         }
       ],
       "dates": [
         "2026-11-05",
         "2026-11-06",
         "2026-11-27",
-        "2026-12-03"
+        "2026-12-03",
+        "2026-12-05"
       ],
-      "observedDays": 4,
-      "daysAtLeast": 4,
+      "observedDays": 5,
+      "daysAtLeast": 5,
       "hasUndatedHistory": false,
       "consecutiveDays": 2,
       "score": null,
@@ -929,11 +956,11 @@ window.FEEDING_DATA = {
       ],
       "latest": {
         "foodId": "beef",
-        "date": "2026-12-03",
+        "date": "2026-12-05",
         "ingredients": "牛肉（其他配料未提供）",
         "texture": "未提供",
         "textureGroup": "未記錄",
-        "amount": "少量（牛肉加南瓜合計描述，各自份量未提供）",
+        "amount": "已吃，份量未提供",
         "interest": "未提供",
         "reaction": "未提供",
         "score": null,
@@ -1276,7 +1303,7 @@ window.FEEDING_DATA = {
       "daysAtLeast": 3,
       "hasUndatedHistory": false,
       "consecutiveDays": 2,
-      "score": -3.0561797752808992,
+      "score": -3.0549450549450547,
       "feedbackDays": 2,
       "evidence": [
         {
@@ -1716,7 +1743,7 @@ window.FEEDING_DATA = {
       "baseline": false,
       "firstTriedDate": "2026-12-03",
       "tolerance": "已嘗試，觀察中",
-      "note": "12/03 首次記錄，12/04 再次吃。兩天皆吃小麥麵，完整成分、質地、份量與反應未提供。",
+      "note": "12/03 首次記錄，至 12/05 連續三天吃小麥麵，完整成分、質地、份量與反應未提供。",
       "entries": [
         {
           "foodId": "wheat",
@@ -1741,16 +1768,29 @@ window.FEEDING_DATA = {
           "reaction": "未提供",
           "score": null,
           "evidence": []
+        },
+        {
+          "foodId": "wheat",
+          "date": "2026-12-05",
+          "ingredients": "小麥麵（其他配料未提供）",
+          "texture": "未提供",
+          "textureGroup": "未記錄",
+          "amount": "已吃，份量未提供",
+          "interest": "未提供",
+          "reaction": "未提供",
+          "score": null,
+          "evidence": []
         }
       ],
       "dates": [
         "2026-12-03",
-        "2026-12-04"
+        "2026-12-04",
+        "2026-12-05"
       ],
-      "observedDays": 2,
-      "daysAtLeast": 2,
+      "observedDays": 3,
+      "daysAtLeast": 3,
       "hasUndatedHistory": false,
-      "consecutiveDays": 2,
+      "consecutiveDays": 3,
       "score": null,
       "feedbackDays": 0,
       "evidence": [],
@@ -1759,7 +1799,7 @@ window.FEEDING_DATA = {
       ],
       "latest": {
         "foodId": "wheat",
-        "date": "2026-12-04",
+        "date": "2026-12-05",
         "ingredients": "小麥麵（其他配料未提供）",
         "texture": "未提供",
         "textureGroup": "未記錄",
@@ -2692,6 +2732,42 @@ window.FEEDING_DATA = {
       "ingredients": "紅蘿蔔（其他配料未提供）",
       "texture": "紅蘿蔔泥",
       "textureGroup": "泥狀",
+      "amount": "已吃，份量未提供",
+      "interest": "未提供",
+      "reaction": "未提供",
+      "score": null,
+      "evidence": []
+    },
+    {
+      "foodId": "wheat",
+      "date": "2026-12-05",
+      "ingredients": "小麥麵（其他配料未提供）",
+      "texture": "未提供",
+      "textureGroup": "未記錄",
+      "amount": "已吃，份量未提供",
+      "interest": "未提供",
+      "reaction": "未提供",
+      "score": null,
+      "evidence": []
+    },
+    {
+      "foodId": "beef",
+      "date": "2026-12-05",
+      "ingredients": "牛肉（其他配料未提供）",
+      "texture": "未提供",
+      "textureGroup": "未記錄",
+      "amount": "已吃，份量未提供",
+      "interest": "未提供",
+      "reaction": "未提供",
+      "score": null,
+      "evidence": []
+    },
+    {
+      "foodId": "pumpkin",
+      "date": "2026-12-05",
+      "ingredients": "南瓜（其他配料未提供）",
+      "texture": "未提供",
+      "textureGroup": "未記錄",
       "amount": "已吃，份量未提供",
       "interest": "未提供",
       "reaction": "未提供",
