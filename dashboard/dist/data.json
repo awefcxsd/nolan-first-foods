@@ -4,7 +4,7 @@
   "actualStartDate": "2026-10-21",
   "baselineReportedAt": "2026-10-29",
   "firstLogDate": "2026-10-21",
-  "asOf": "2026-12-05",
+  "asOf": "2026-12-06",
   "logDates": [
     "2026-10-21",
     "2026-10-22",
@@ -41,7 +41,8 @@
     "2026-12-02",
     "2026-12-03",
     "2026-12-04",
-    "2026-12-05"
+    "2026-12-05",
+    "2026-12-06"
   ],
   "categoryOrder": [
     "蛋白質",
@@ -367,7 +368,7 @@
       "daysAtLeast": 12,
       "hasUndatedHistory": false,
       "consecutiveDays": 3,
-      "score": 2.5185185185185186,
+      "score": 2.5182481751824817,
       "feedbackDays": 2,
       "evidence": [
         {
@@ -628,7 +629,7 @@
       "daysAtLeast": 2,
       "hasUndatedHistory": false,
       "consecutiveDays": 2,
-      "score": 5.000000000000001,
+      "score": 5,
       "feedbackDays": 1,
       "evidence": [
         {
@@ -693,7 +694,7 @@
       "baseline": false,
       "confirmationDate": "2026-11-02",
       "tolerance": "已確認耐受（家庭觀察）",
-      "note": "家長確認先前耐受。11/02 首次嘗試，11/03 少量、一點點；11/16、11/20、11/21、11/30 再次吃，共 6 天實吃紀錄，最長連續 2 天。11/16、11/20、11/21 份量、質地與反應未提供；品牌、完整配料及是否含鐵待補。 11/30 的份量、質地與反應未提供。 12/03、12/04 再次吃，份量、質地與反應未提供。",
+      "note": "家長確認先前耐受。11/02 首次嘗試，11/03 少量、一點點；11/16、11/20、11/21、11/30 再次吃，共 6 天實吃紀錄，最長連續 2 天。11/16、11/20、11/21 份量、質地與反應未提供；品牌、完整配料及是否含鐵待補。 11/30 的份量、質地與反應未提供。 12/03、12/04、12/06 再次吃，份量、質地與反應未提供。",
       "entries": [
         {
           "foodId": "oats",
@@ -811,6 +812,18 @@
           "reaction": "未提供",
           "score": null,
           "evidence": []
+        },
+        {
+          "foodId": "oats",
+          "date": "2026-12-06",
+          "ingredients": "燕麥（其他配料未提供）",
+          "texture": "未提供",
+          "textureGroup": "未記錄",
+          "amount": "已吃，份量未提供",
+          "interest": "未提供",
+          "reaction": "未提供",
+          "score": null,
+          "evidence": []
         }
       ],
       "dates": [
@@ -822,10 +835,11 @@
         "2026-11-30",
         "2026-12-02",
         "2026-12-03",
-        "2026-12-04"
+        "2026-12-04",
+        "2026-12-06"
       ],
-      "observedDays": 9,
-      "daysAtLeast": 9,
+      "observedDays": 10,
+      "daysAtLeast": 10,
       "hasUndatedHistory": false,
       "consecutiveDays": 3,
       "score": 5,
@@ -851,7 +865,7 @@
       ],
       "latest": {
         "foodId": "oats",
-        "date": "2026-12-04",
+        "date": "2026-12-06",
         "ingredients": "燕麥（其他配料未提供）",
         "texture": "未提供",
         "textureGroup": "未記錄",
@@ -979,7 +993,7 @@
       "baseline": false,
       "firstTriedDate": "2026-11-10",
       "tolerance": "已嘗試，觀察中",
-      "note": "11/10 首次記錄，是否更早吃過待補。家長回報 Nolan 很喜歡花椰菜；11/13、11/15 再次吃，共 3 天實吃紀錄；份量、質地與反應未提供。",
+      "note": "11/10 首次記錄，是否更早吃過待補。家長回報 Nolan 很喜歡花椰菜；11/13、11/15、12/06 再次吃，共 4 天實吃紀錄；份量、質地與反應未提供。",
       "entries": [
         {
           "foodId": "broccoli",
@@ -1021,15 +1035,28 @@
           "reaction": "未提供",
           "score": null,
           "evidence": []
+        },
+        {
+          "foodId": "broccoli",
+          "date": "2026-12-06",
+          "ingredients": "花椰菜（其他配料未提供）",
+          "texture": "未提供",
+          "textureGroup": "未記錄",
+          "amount": "已吃，份量未提供",
+          "interest": "未提供",
+          "reaction": "未提供",
+          "score": null,
+          "evidence": []
         }
       ],
       "dates": [
         "2026-11-10",
         "2026-11-13",
-        "2026-11-15"
+        "2026-11-15",
+        "2026-12-06"
       ],
-      "observedDays": 3,
-      "daysAtLeast": 3,
+      "observedDays": 4,
+      "daysAtLeast": 4,
       "hasUndatedHistory": false,
       "consecutiveDays": 1,
       "score": 3,
@@ -1051,7 +1078,7 @@
       ],
       "latest": {
         "foodId": "broccoli",
-        "date": "2026-11-15",
+        "date": "2026-12-06",
         "ingredients": "花椰菜（其他配料未提供）",
         "texture": "未提供",
         "textureGroup": "未記錄",
@@ -1245,7 +1272,7 @@
       "baseline": false,
       "firstTriedDate": "2026-11-16",
       "tolerance": "已嘗試，觀察中",
-      "note": "11/16 首次記錄，是否更早吃過待補；11/17 再次吃，連續 2 天。家長整體回顧「好像沒有很喜歡生的香蕉」，未細分日期，僅彙記一次；猜測可能還不夠熟，熟度與原因未確認。先前份量、具體質地與身體反應未提供。11/22 再次吃，共 3 天，最長連續 2 天。家長回報非常討厭香蕉，吃了一口就吐，原因未確認。",
+      "note": "11/16 首次記錄，是否更早吃過待補；11/17 再次吃，連續 2 天。家長整體回顧「好像沒有很喜歡生的香蕉」，未細分日期，僅彙記一次；猜測可能還不夠熟，熟度與原因未確認。先前份量、具體質地與身體反應未提供。11/22 再次吃。家長回報非常討厭香蕉，吃了一口就吐，原因未確認。12/06 再次吃，還是不喜歡香蕉，份量、質地與反應未提供。共 4 天，最長連續 2 天。",
       "entries": [
         {
           "foodId": "banana",
@@ -1292,19 +1319,37 @@
               "label": "明確表達討厭"
             }
           ]
+        },
+        {
+          "foodId": "banana",
+          "date": "2026-12-06",
+          "ingredients": "香蕉（其他配料未提供）",
+          "texture": "未提供",
+          "textureGroup": "未記錄",
+          "amount": "已吃，份量未提供",
+          "interest": "還是不喜歡吃香蕉",
+          "reaction": "未提供",
+          "score": -2,
+          "evidence": [
+            {
+              "weight": -2,
+              "label": "接受度較低"
+            }
+          ]
         }
       ],
       "dates": [
         "2026-11-16",
         "2026-11-17",
-        "2026-11-22"
+        "2026-11-22",
+        "2026-12-06"
       ],
-      "observedDays": 3,
-      "daysAtLeast": 3,
+      "observedDays": 4,
+      "daysAtLeast": 4,
       "hasUndatedHistory": false,
       "consecutiveDays": 2,
-      "score": -3.0549450549450547,
-      "feedbackDays": 2,
+      "score": -2.594419733117671,
+      "feedbackDays": 3,
       "evidence": [
         {
           "date": "2026-11-17",
@@ -1325,6 +1370,16 @@
               "label": "明確表達討厭"
             }
           ]
+        },
+        {
+          "date": "2026-12-06",
+          "quote": "已吃，份量未提供；還是不喜歡吃香蕉",
+          "cues": [
+            {
+              "weight": -2,
+              "label": "接受度較低"
+            }
+          ]
         }
       ],
       "textures": [
@@ -1332,18 +1387,18 @@
       ],
       "latest": {
         "foodId": "banana",
-        "date": "2026-11-22",
+        "date": "2026-12-06",
         "ingredients": "香蕉（其他配料未提供）",
         "texture": "未提供",
         "textureGroup": "未記錄",
-        "amount": "一口",
-        "interest": "非常討厭香蕉",
-        "reaction": "吃了一口就吐",
-        "score": -4,
+        "amount": "已吃，份量未提供",
+        "interest": "還是不喜歡吃香蕉",
+        "reaction": "未提供",
+        "score": -2,
         "evidence": [
           {
-            "weight": -4,
-            "label": "明確表達討厭"
+            "weight": -2,
+            "label": "接受度較低"
           }
         ]
       },
@@ -2773,6 +2828,47 @@
       "reaction": "未提供",
       "score": null,
       "evidence": []
+    },
+    {
+      "foodId": "oats",
+      "date": "2026-12-06",
+      "ingredients": "燕麥（其他配料未提供）",
+      "texture": "未提供",
+      "textureGroup": "未記錄",
+      "amount": "已吃，份量未提供",
+      "interest": "未提供",
+      "reaction": "未提供",
+      "score": null,
+      "evidence": []
+    },
+    {
+      "foodId": "banana",
+      "date": "2026-12-06",
+      "ingredients": "香蕉（其他配料未提供）",
+      "texture": "未提供",
+      "textureGroup": "未記錄",
+      "amount": "已吃，份量未提供",
+      "interest": "還是不喜歡吃香蕉",
+      "reaction": "未提供",
+      "score": -2,
+      "evidence": [
+        {
+          "weight": -2,
+          "label": "接受度較低"
+        }
+      ]
+    },
+    {
+      "foodId": "broccoli",
+      "date": "2026-12-06",
+      "ingredients": "花椰菜（其他配料未提供）",
+      "texture": "未提供",
+      "textureGroup": "未記錄",
+      "amount": "已吃，份量未提供",
+      "interest": "未提供",
+      "reaction": "未提供",
+      "score": null,
+      "evidence": []
     }
   ],
   "allergies": {
@@ -2787,7 +2883,7 @@
   "planning": {
     "start": "2026-10-21",
     "end": "2027-05-21",
-    "referenceDate": "2026-12-05",
+    "referenceDate": "2026-12-06",
     "checkedDate": "2026-11-02",
     "scheduleStart": "2026-10-30",
     "readinessConfirmed": false,
