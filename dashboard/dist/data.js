@@ -4,7 +4,7 @@ window.FEEDING_DATA = {
   "actualStartDate": "2026-10-21",
   "baselineReportedAt": "2026-10-29",
   "firstLogDate": "2026-10-21",
-  "asOf": "2026-12-06",
+  "asOf": "2026-12-07",
   "logDates": [
     "2026-10-21",
     "2026-10-22",
@@ -42,7 +42,8 @@ window.FEEDING_DATA = {
     "2026-12-03",
     "2026-12-04",
     "2026-12-05",
-    "2026-12-06"
+    "2026-12-06",
+    "2026-12-07"
   ],
   "categoryOrder": [
     "蛋白質",
@@ -368,7 +369,7 @@ window.FEEDING_DATA = {
       "daysAtLeast": 12,
       "hasUndatedHistory": false,
       "consecutiveDays": 3,
-      "score": 2.5182481751824817,
+      "score": 2.5179856115107913,
       "feedbackDays": 2,
       "evidence": [
         {
@@ -694,7 +695,7 @@ window.FEEDING_DATA = {
       "baseline": false,
       "confirmationDate": "2026-11-02",
       "tolerance": "已確認耐受（家庭觀察）",
-      "note": "家長確認先前耐受。11/02 首次嘗試，11/03 少量、一點點；11/16、11/20、11/21、11/30 再次吃，共 6 天實吃紀錄，最長連續 2 天。11/16、11/20、11/21 份量、質地與反應未提供；品牌、完整配料及是否含鐵待補。 11/30 的份量、質地與反應未提供。 12/03、12/04、12/06 再次吃，份量、質地與反應未提供。",
+      "note": "家長確認先前耐受。11/02 首次嘗試，11/03 少量、一點點；11/16、11/20、11/21、11/30 再次吃，共 6 天實吃紀錄，最長連續 2 天。11/16、11/20、11/21 份量、質地與反應未提供；品牌、完整配料及是否含鐵待補。 11/30 的份量、質地與反應未提供。 12/03、12/04、12/06 再次吃，份量、質地與反應未提供。 12/07 再次吃燕麥，份量、質地與反應未提供。",
       "entries": [
         {
           "foodId": "oats",
@@ -824,6 +825,18 @@ window.FEEDING_DATA = {
           "reaction": "未提供",
           "score": null,
           "evidence": []
+        },
+        {
+          "foodId": "oats",
+          "date": "2026-12-07",
+          "ingredients": "燕麥（其他配料未提供）",
+          "texture": "未提供",
+          "textureGroup": "未記錄",
+          "amount": "已吃，份量未提供",
+          "interest": "未提供",
+          "reaction": "未提供",
+          "score": null,
+          "evidence": []
         }
       ],
       "dates": [
@@ -836,13 +849,14 @@ window.FEEDING_DATA = {
         "2026-12-02",
         "2026-12-03",
         "2026-12-04",
-        "2026-12-06"
+        "2026-12-06",
+        "2026-12-07"
       ],
-      "observedDays": 10,
-      "daysAtLeast": 10,
+      "observedDays": 11,
+      "daysAtLeast": 11,
       "hasUndatedHistory": false,
       "consecutiveDays": 3,
-      "score": 5,
+      "score": 5.000000000000001,
       "feedbackDays": 1,
       "evidence": [
         {
@@ -865,7 +879,7 @@ window.FEEDING_DATA = {
       ],
       "latest": {
         "foodId": "oats",
-        "date": "2026-12-06",
+        "date": "2026-12-07",
         "ingredients": "燕麥（其他配料未提供）",
         "texture": "未提供",
         "textureGroup": "未記錄",
@@ -1101,7 +1115,7 @@ window.FEEDING_DATA = {
       "baseline": false,
       "firstTriedDate": "2026-11-11",
       "tolerance": "已嘗試，觀察中",
-      "note": "11/11 首次記錄，是否更早吃過待補。11/12、11/13、11/17、11/22 再次吃，共 10 天，最長連續 3 天；份量、質地與反應未提供。 11/29 再次吃。11/29 餐後一陣子有水便和嘔吐，原因及與個別食材的關聯未確認。 11/23 吃蛋泥，份量與反應未提供。 12/01 家長回報 Nolan 不太喜歡蛋和紅蘿蔔泥的搭配。 12/03 吃少量蛋和紅蘿蔔，12/04 吃新鮮蛋泥。",
+      "note": "11/11 首次記錄，是否更早吃過待補。11/12、11/13、11/17、11/22 再次吃，共 11 天，最長連續 3 天；份量、質地與反應未提供。 11/29 再次吃。11/29 餐後一陣子有水便和嘔吐，原因及與個別食材的關聯未確認。 11/23 吃蛋泥，份量與反應未提供。 12/01 家長回報 Nolan 不太喜歡蛋和紅蘿蔔泥的搭配。 12/03 吃少量蛋和紅蘿蔔，12/04 吃新鮮蛋泥。 12/07 再次吃蛋，份量、質地與反應未提供。",
       "entries": [
         {
           "foodId": "egg",
@@ -1222,6 +1236,18 @@ window.FEEDING_DATA = {
           "reaction": "未提供",
           "score": null,
           "evidence": []
+        },
+        {
+          "foodId": "egg",
+          "date": "2026-12-07",
+          "ingredients": "蛋（其他配料未提供）",
+          "texture": "未提供",
+          "textureGroup": "未記錄",
+          "amount": "已吃，份量未提供",
+          "interest": "未提供",
+          "reaction": "未提供",
+          "score": null,
+          "evidence": []
         }
       ],
       "dates": [
@@ -1234,10 +1260,11 @@ window.FEEDING_DATA = {
         "2026-11-29",
         "2026-12-01",
         "2026-12-03",
-        "2026-12-04"
+        "2026-12-04",
+        "2026-12-07"
       ],
-      "observedDays": 10,
-      "daysAtLeast": 10,
+      "observedDays": 11,
+      "daysAtLeast": 11,
       "hasUndatedHistory": false,
       "consecutiveDays": 3,
       "score": null,
@@ -1249,10 +1276,10 @@ window.FEEDING_DATA = {
       ],
       "latest": {
         "foodId": "egg",
-        "date": "2026-12-04",
+        "date": "2026-12-07",
         "ingredients": "蛋（其他配料未提供）",
-        "texture": "新鮮蛋泥",
-        "textureGroup": "泥狀",
+        "texture": "未提供",
+        "textureGroup": "未記錄",
         "amount": "已吃，份量未提供",
         "interest": "未提供",
         "reaction": "未提供",
@@ -1348,7 +1375,7 @@ window.FEEDING_DATA = {
       "daysAtLeast": 4,
       "hasUndatedHistory": false,
       "consecutiveDays": 2,
-      "score": -2.594419733117671,
+      "score": -2.5967276227141483,
       "feedbackDays": 3,
       "evidence": [
         {
@@ -1856,6 +1883,59 @@ window.FEEDING_DATA = {
         "foodId": "wheat",
         "date": "2026-12-05",
         "ingredients": "小麥麵（其他配料未提供）",
+        "texture": "未提供",
+        "textureGroup": "未記錄",
+        "amount": "已吃，份量未提供",
+        "interest": "未提供",
+        "reaction": "未提供",
+        "score": null,
+        "evidence": []
+      },
+      "attention": false
+    },
+    {
+      "id": "salmon",
+      "name": "鮭魚",
+      "icon": "🐟",
+      "category": "蛋白質",
+      "aliases": [
+        "鮭魚"
+      ],
+      "baseline": false,
+      "firstTriedDate": "2026-12-07",
+      "tolerance": "已嘗試，觀察中",
+      "note": "12/07 首次記錄，份量、質地與反應未提供。",
+      "entries": [
+        {
+          "foodId": "salmon",
+          "date": "2026-12-07",
+          "ingredients": "鮭魚（其他配料未提供）",
+          "texture": "未提供",
+          "textureGroup": "未記錄",
+          "amount": "已吃，份量未提供",
+          "interest": "未提供",
+          "reaction": "未提供",
+          "score": null,
+          "evidence": []
+        }
+      ],
+      "dates": [
+        "2026-12-07"
+      ],
+      "observedDays": 1,
+      "daysAtLeast": 1,
+      "hasUndatedHistory": false,
+      "consecutiveDays": 1,
+      "score": null,
+      "feedbackDays": 0,
+      "evidence": [],
+      "textures": [
+        "未記錄"
+      ],
+      "latest": {
+        "foodId": "salmon",
+        "date": "2026-12-07",
+        "ingredients": "鮭魚（其他配料未提供）",
         "texture": "未提供",
         "textureGroup": "未記錄",
         "amount": "已吃，份量未提供",
@@ -2869,6 +2949,42 @@ window.FEEDING_DATA = {
       "reaction": "未提供",
       "score": null,
       "evidence": []
+    },
+    {
+      "foodId": "salmon",
+      "date": "2026-12-07",
+      "ingredients": "鮭魚（其他配料未提供）",
+      "texture": "未提供",
+      "textureGroup": "未記錄",
+      "amount": "已吃，份量未提供",
+      "interest": "未提供",
+      "reaction": "未提供",
+      "score": null,
+      "evidence": []
+    },
+    {
+      "foodId": "egg",
+      "date": "2026-12-07",
+      "ingredients": "蛋（其他配料未提供）",
+      "texture": "未提供",
+      "textureGroup": "未記錄",
+      "amount": "已吃，份量未提供",
+      "interest": "未提供",
+      "reaction": "未提供",
+      "score": null,
+      "evidence": []
+    },
+    {
+      "foodId": "oats",
+      "date": "2026-12-07",
+      "ingredients": "燕麥（其他配料未提供）",
+      "texture": "未提供",
+      "textureGroup": "未記錄",
+      "amount": "已吃，份量未提供",
+      "interest": "未提供",
+      "reaction": "未提供",
+      "score": null,
+      "evidence": []
     }
   ],
   "allergies": {
@@ -2883,7 +2999,7 @@ window.FEEDING_DATA = {
   "planning": {
     "start": "2026-10-21",
     "end": "2027-05-21",
-    "referenceDate": "2026-12-06",
+    "referenceDate": "2026-12-07",
     "checkedDate": "2026-11-02",
     "scheduleStart": "2026-10-30",
     "readinessConfirmed": false,
