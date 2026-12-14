@@ -20,7 +20,7 @@ const data=buildData(fileURLToPath(new URL('../logs/',import.meta.url)),metadata
 assert.equal(data.foods.length,16);
 assert.equal(data.foods.filter(f=>f.tolerance==='已確認耐受（家庭觀察）').length,5,'依家長確認更新所有已試食材的狀態');
 assert.equal(data.foods.find(f=>f.id==='egg').consecutiveDays,3);
-assert.equal(data.foods.find(f=>f.id==='egg').observedDays,11);
+assert.equal(data.foods.find(f=>f.id==='egg').observedDays,12);
 assert.equal(data.foods.find(f=>f.id==='banana').observedDays,4);
 assert.equal(data.foods.find(f=>f.id==='banana').consecutiveDays,2);
 assert.equal(data.foods.find(f=>f.id==='banana').feedbackDays,3,'跨日回顧只計一次');
@@ -40,8 +40,8 @@ assert.equal(data.foods.find(f=>f.id==='beef').tolerance,'已嘗試，觀察中'
 assert.equal(data.foods.find(f=>f.id==='beef').latest.reaction,'未提供');
 assert.equal(data.actualStartDate,'2026-10-21');
 assert.equal(data.firstLogDate,'2026-10-21');
-assert.equal((Date.parse(data.asOf)-Date.parse(data.actualStartDate))/86400000+1,51);
-assert.equal(data.logDates.length,41);
+assert.equal((Date.parse(data.asOf)-Date.parse(data.actualStartDate))/86400000+1,54);
+assert.equal(data.logDates.length,43);
 assert.equal(data.foods.find(f=>f.id==='rice').daysAtLeast,4,'歷史三天與10/30共四天，不再額外重複相加');
 for(const id of ['rice','sweet-potato']){
   const food=data.foods.find(f=>f.id===id);
@@ -52,8 +52,10 @@ assert.equal(data.foods.find(f=>f.id==='avocado').observedDays,2,'耐受確認�
 assert.equal(data.foods.find(f=>f.id==='pumpkin').observedDays,12);
 assert.equal(data.foods.find(f=>f.id==='pumpkin').consecutiveDays,3);
 assert.equal(data.foods.find(f=>f.id==='oats').consecutiveDays,4);
-assert.equal(data.foods.find(f=>f.id==='oats').observedDays,13);
-assert.equal(data.foods.find(f=>f.id==='peanut').observedDays,4);
+assert.equal(data.foods.find(f=>f.id==='oats').observedDays,14);
+assert.equal(data.foods.find(f=>f.id==='peanut').observedDays,5);
+assert.equal(data.foods.find(f=>f.id==='tofu').observedDays,3);
+assert.equal(data.foods.find(f=>f.id==='tofu').consecutiveDays,2);
 assert.equal(data.foods.find(f=>f.id==='yogurt').consecutiveDays,3);
 assert.equal(data.foods.find(f=>f.id==='oats').textures[0],'未記錄','不依食物名稱推測質地');
 assert.equal(data.foods.find(f=>f.id==='sweet-potato').attention,true);
@@ -138,7 +140,7 @@ assert(!/id="stats"[^>]*>\s*<\/section>/.test(staticHtml),'統計不可只剩空
 assert(!/id="donut"[^>]*>\s*<\/div>/.test(staticHtml),'分類圖必須在 HTML 內');
 assert(staticHtml.includes('目前尚未發現過敏原'));
 assert(staticHtml.includes('自 2026-10-21 起'));
-assert(staticHtml.includes('51<small>天</small>'));
+assert(staticHtml.includes('54<small>天</small>'));
 assert(!staticHtml.includes('最初回報的滋味'),'已補齊首次日期後，時間軸不得仍把三種食物併在10/29');
 assert(!staticRows.includes('另含家長補充，日期待補'));
 const delivered=fs.readFileSync(new URL('./dist/index.html',import.meta.url),'utf8');
