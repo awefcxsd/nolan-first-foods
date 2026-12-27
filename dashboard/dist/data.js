@@ -4,7 +4,7 @@ window.FEEDING_DATA = {
   "actualStartDate": "2026-10-21",
   "baselineReportedAt": "2026-10-29",
   "firstLogDate": "2026-10-21",
-  "asOf": "2026-12-22",
+  "asOf": "2026-12-25",
   "logDates": [
     "2026-10-21",
     "2026-10-22",
@@ -53,7 +53,9 @@ window.FEEDING_DATA = {
     "2026-12-18",
     "2026-12-19",
     "2026-12-21",
-    "2026-12-22"
+    "2026-12-22",
+    "2026-12-24",
+    "2026-12-25"
   ],
   "categoryOrder": [
     "蛋白質",
@@ -200,7 +202,7 @@ window.FEEDING_DATA = {
       "confirmedConsecutiveDays": 3,
       "confirmationDate": "2026-11-02",
       "tolerance": "已確認耐受（家庭觀察）",
-      "note": "10/24–10/26 連續三天吃南瓜，整段回顧不錯；10/31 細泥吃得挺好；11/03 少量、一點點，反應未提供；11/05 無特別反應；11/06、11/11、11/15、11/27 再次吃。11/05–11/06、11/11、11/15、11/27 份量與質地未提供，11/06、11/11、11/15、11/27 反應未提供。 12/03 吃少量牛肉加南瓜，個別份量未提供。 12/05 再次吃南瓜，12/18 再次吃，共 14 天實吃紀錄。 12/21 再次吃南瓜。",
+      "note": "10/24–10/26 連續三天吃南瓜，整段回顧不錯；10/31 細泥吃得挺好；11/03 少量、一點點，反應未提供；11/05 無特別反應；11/06、11/11、11/15、11/27 再次吃。11/05–11/06、11/11、11/15、11/27 份量與質地未提供，11/06、11/11、11/15、11/27 反應未提供。 12/03 吃少量牛肉加南瓜，個別份量未提供。 12/05 再次吃南瓜，12/18 再次吃，共 15 天實吃紀錄。 12/21 再次吃南瓜。 12/25 吃南瓜牛肉加杏仁燕麥。",
       "entries": [
         {
           "foodId": "pumpkin",
@@ -383,6 +385,18 @@ window.FEEDING_DATA = {
           "reaction": "未提供",
           "score": null,
           "evidence": []
+        },
+        {
+          "foodId": "pumpkin",
+          "date": "2026-12-25",
+          "ingredients": "南瓜（其他配料未提供）",
+          "texture": "未提供",
+          "textureGroup": "未記錄",
+          "amount": "已吃，份量未提供",
+          "interest": "未提供",
+          "reaction": "未提供",
+          "score": null,
+          "evidence": []
         }
       ],
       "dates": [
@@ -399,13 +413,14 @@ window.FEEDING_DATA = {
         "2026-12-03",
         "2026-12-05",
         "2026-12-18",
-        "2026-12-21"
+        "2026-12-21",
+        "2026-12-25"
       ],
-      "observedDays": 14,
-      "daysAtLeast": 14,
+      "observedDays": 15,
+      "daysAtLeast": 15,
       "hasUndatedHistory": false,
       "consecutiveDays": 3,
-      "score": 2.514792899408284,
+      "score": 2.5142857142857142,
       "feedbackDays": 2,
       "evidence": [
         {
@@ -439,7 +454,7 @@ window.FEEDING_DATA = {
       ],
       "latest": {
         "foodId": "pumpkin",
-        "date": "2026-12-21",
+        "date": "2026-12-25",
         "ingredients": "南瓜（其他配料未提供）",
         "texture": "未提供",
         "textureGroup": "未記錄",
@@ -731,7 +746,7 @@ window.FEEDING_DATA = {
       "baseline": false,
       "confirmationDate": "2026-11-02",
       "tolerance": "已確認耐受（家庭觀察）",
-      "note": "家長確認先前耐受。11/02 首次嘗試，11/03 少量、一點點；11/16、11/20、11/21、11/30 再次吃，共 6 天實吃紀錄，最長連續 2 天。11/16、11/20、11/21 份量、質地與反應未提供；品牌、完整配料及是否含鐵待補。 11/30 的份量、質地與反應未提供。 12/03、12/04、12/06 再次吃，份量、質地與反應未提供。 12/07 再次吃燕麥，份量、質地與反應未提供。 12/06 至 12/09 連續吃 4 天，12/12、12/16、12/18 再次吃，累計 17 天。 12/22 吃花生杏仁燕麥。",
+      "note": "家長確認先前耐受。11/02 首次嘗試，11/03 少量、一點點；11/16、11/20、11/21、11/30 再次吃，共 6 天實吃紀錄，最長連續 2 天。11/16、11/20、11/21 份量、質地與反應未提供；品牌、完整配料及是否含鐵待補。 11/30 的份量、質地與反應未提供。 12/03、12/04、12/06 再次吃，份量、質地與反應未提供。 12/07 再次吃燕麥，份量、質地與反應未提供。 12/06 至 12/09 連續吃 4 天，12/12、12/16、12/18 再次吃，累計 18 天。 12/22 吃花生杏仁燕麥。 12/25 吃南瓜牛肉加杏仁燕麥。",
       "entries": [
         {
           "foodId": "oats",
@@ -945,6 +960,18 @@ window.FEEDING_DATA = {
           "reaction": "未提供",
           "score": null,
           "evidence": []
+        },
+        {
+          "foodId": "oats",
+          "date": "2026-12-25",
+          "ingredients": "燕麥（其他配料未提供）",
+          "texture": "未提供",
+          "textureGroup": "未記錄",
+          "amount": "已吃，份量未提供",
+          "interest": "未提供",
+          "reaction": "未提供",
+          "score": null,
+          "evidence": []
         }
       ],
       "dates": [
@@ -964,10 +991,11 @@ window.FEEDING_DATA = {
         "2026-12-12",
         "2026-12-16",
         "2026-12-18",
-        "2026-12-22"
+        "2026-12-22",
+        "2026-12-25"
       ],
-      "observedDays": 17,
-      "daysAtLeast": 17,
+      "observedDays": 18,
+      "daysAtLeast": 18,
       "hasUndatedHistory": false,
       "consecutiveDays": 4,
       "score": 5,
@@ -993,7 +1021,7 @@ window.FEEDING_DATA = {
       ],
       "latest": {
         "foodId": "oats",
-        "date": "2026-12-22",
+        "date": "2026-12-25",
         "ingredients": "燕麥（其他配料未提供）",
         "texture": "未提供",
         "textureGroup": "未記錄",
@@ -1016,7 +1044,7 @@ window.FEEDING_DATA = {
       "baseline": false,
       "firstTriedDate": "2026-11-05",
       "tolerance": "已嘗試，觀察中",
-      "note": "11/05 首次記錄，是否更早吃過待補。11/05 家長回報無特別反應；11/06、11/27 再次吃，反應未提供；共 7 天實吃紀錄，最長連續 2 天（11/05–11/06）。份量、質地與觀察時間未提供。 12/03 吃少量牛肉加南瓜，個別份量未提供。 12/05 再次吃牛肉，份量、質地與反應未提供。 12/18 再次吃牛肉，份量、質地與反應未提供。 12/21 再次吃牛肉。",
+      "note": "11/05 首次記錄，是否更早吃過待補。11/05 家長回報無特別反應；11/06、11/27 再次吃，反應未提供；共 8 天實吃紀錄，最長連續 2 天（11/05–11/06）。份量、質地與觀察時間未提供。 12/03 吃少量牛肉加南瓜，個別份量未提供。 12/05 再次吃牛肉，份量、質地與反應未提供。 12/18 再次吃牛肉，份量、質地與反應未提供。 12/21 再次吃牛肉。 12/25 吃南瓜牛肉加杏仁燕麥。",
       "entries": [
         {
           "foodId": "beef",
@@ -1101,6 +1129,18 @@ window.FEEDING_DATA = {
           "reaction": "未提供",
           "score": null,
           "evidence": []
+        },
+        {
+          "foodId": "beef",
+          "date": "2026-12-25",
+          "ingredients": "牛肉（其他配料未提供）",
+          "texture": "未提供",
+          "textureGroup": "未記錄",
+          "amount": "已吃，份量未提供",
+          "interest": "未提供",
+          "reaction": "未提供",
+          "score": null,
+          "evidence": []
         }
       ],
       "dates": [
@@ -1110,10 +1150,11 @@ window.FEEDING_DATA = {
         "2026-12-03",
         "2026-12-05",
         "2026-12-18",
-        "2026-12-21"
+        "2026-12-21",
+        "2026-12-25"
       ],
-      "observedDays": 7,
-      "daysAtLeast": 7,
+      "observedDays": 8,
+      "daysAtLeast": 8,
       "hasUndatedHistory": false,
       "consecutiveDays": 2,
       "score": null,
@@ -1124,7 +1165,7 @@ window.FEEDING_DATA = {
       ],
       "latest": {
         "foodId": "beef",
-        "date": "2026-12-21",
+        "date": "2026-12-25",
         "ingredients": "牛肉（其他配料未提供）",
         "texture": "未提供",
         "textureGroup": "未記錄",
@@ -1213,7 +1254,7 @@ window.FEEDING_DATA = {
       "daysAtLeast": 4,
       "hasUndatedHistory": false,
       "consecutiveDays": 1,
-      "score": 3,
+      "score": 3.0000000000000004,
       "feedbackDays": 1,
       "evidence": [
         {
@@ -1255,7 +1296,7 @@ window.FEEDING_DATA = {
       "baseline": false,
       "firstTriedDate": "2026-11-11",
       "tolerance": "已嘗試，觀察中",
-      "note": "11/11 首次記錄，是否更早吃過待補。11/12、11/13、11/17、11/22 再次吃，共 12 天，最長連續 3 天；份量、質地與反應未提供。 11/29 再次吃。11/29 餐後一陣子有水便和嘔吐，原因及與個別食材的關聯未確認。 11/23 吃蛋泥，份量與反應未提供。 12/01 家長回報 Nolan 不太喜歡蛋和紅蘿蔔泥的搭配。 12/03 吃少量蛋和紅蘿蔔，12/04 吃新鮮蛋泥。 12/07、12/12 再次吃蛋，份量、質地與反應未提供。",
+      "note": "11/11 首次記錄，是否更早吃過待補。11/12、11/13、11/17、11/22 再次吃，共 13 天，最長連續 3 天；份量、質地與反應未提供。 11/29 再次吃。11/29 餐後一陣子有水便和嘔吐，原因及與個別食材的關聯未確認。 11/23 吃蛋泥，份量與反應未提供。 12/01 家長回報 Nolan 不太喜歡蛋和紅蘿蔔泥的搭配。 12/03 吃少量蛋和紅蘿蔔，12/04 吃新鮮蛋泥。 12/07、12/12 再次吃蛋，份量、質地與反應未提供。 12/24 吃蛋加四季豆。",
       "entries": [
         {
           "foodId": "egg",
@@ -1400,6 +1441,18 @@ window.FEEDING_DATA = {
           "reaction": "未提供",
           "score": null,
           "evidence": []
+        },
+        {
+          "foodId": "egg",
+          "date": "2026-12-24",
+          "ingredients": "蛋（其他配料未提供）",
+          "texture": "未提供",
+          "textureGroup": "未記錄",
+          "amount": "已吃，份量未提供",
+          "interest": "未提供",
+          "reaction": "未提供",
+          "score": null,
+          "evidence": []
         }
       ],
       "dates": [
@@ -1414,10 +1467,11 @@ window.FEEDING_DATA = {
         "2026-12-03",
         "2026-12-04",
         "2026-12-07",
-        "2026-12-12"
+        "2026-12-12",
+        "2026-12-24"
       ],
-      "observedDays": 12,
-      "daysAtLeast": 12,
+      "observedDays": 13,
+      "daysAtLeast": 13,
       "hasUndatedHistory": false,
       "consecutiveDays": 3,
       "score": null,
@@ -1429,7 +1483,7 @@ window.FEEDING_DATA = {
       ],
       "latest": {
         "foodId": "egg",
-        "date": "2026-12-12",
+        "date": "2026-12-24",
         "ingredients": "蛋（其他配料未提供）",
         "texture": "未提供",
         "textureGroup": "未記錄",
@@ -1528,7 +1582,7 @@ window.FEEDING_DATA = {
       "daysAtLeast": 4,
       "hasUndatedHistory": false,
       "consecutiveDays": 2,
-      "score": -2.6196891191709843,
+      "score": -2.6226291693917587,
       "feedbackDays": 3,
       "evidence": [
         {
@@ -2346,7 +2400,7 @@ window.FEEDING_DATA = {
       "baseline": false,
       "firstTriedDate": "2026-12-18",
       "tolerance": "已嘗試，觀察中",
-      "note": "12/18 首次記錄，做法、份量、質地與反應未提供。 12/19、12/22 再次吃，共 3 天，最長連續 2 天。",
+      "note": "12/18 首次記錄，做法、份量、質地與反應未提供。 12/19、12/22 再次吃，共 4 天，最長連續 2 天。 12/25 吃南瓜牛肉加杏仁燕麥。",
       "entries": [
         {
           "foodId": "almond",
@@ -2383,15 +2437,28 @@ window.FEEDING_DATA = {
           "reaction": "未提供",
           "score": null,
           "evidence": []
+        },
+        {
+          "foodId": "almond",
+          "date": "2026-12-25",
+          "ingredients": "杏仁（其他配料未提供）",
+          "texture": "未提供",
+          "textureGroup": "未記錄",
+          "amount": "已吃，份量未提供",
+          "interest": "未提供",
+          "reaction": "未提供",
+          "score": null,
+          "evidence": []
         }
       ],
       "dates": [
         "2026-12-18",
         "2026-12-19",
-        "2026-12-22"
+        "2026-12-22",
+        "2026-12-25"
       ],
-      "observedDays": 3,
-      "daysAtLeast": 3,
+      "observedDays": 4,
+      "daysAtLeast": 4,
       "hasUndatedHistory": false,
       "consecutiveDays": 2,
       "score": null,
@@ -2402,7 +2469,7 @@ window.FEEDING_DATA = {
       ],
       "latest": {
         "foodId": "almond",
-        "date": "2026-12-22",
+        "date": "2026-12-25",
         "ingredients": "杏仁（其他配料未提供）",
         "texture": "未提供",
         "textureGroup": "未記錄",
@@ -2470,6 +2537,59 @@ window.FEEDING_DATA = {
         "foodId": "shrimp",
         "date": "2026-12-22",
         "ingredients": "蝦子（其他配料未提供）",
+        "texture": "未提供",
+        "textureGroup": "未記錄",
+        "amount": "已吃，份量未提供",
+        "interest": "未提供",
+        "reaction": "未提供",
+        "score": null,
+        "evidence": []
+      },
+      "attention": false
+    },
+    {
+      "id": "green-bean",
+      "name": "四季豆",
+      "icon": "🫛",
+      "category": "蔬菜",
+      "aliases": [
+        "四季豆"
+      ],
+      "baseline": false,
+      "firstTriedDate": "2026-12-24",
+      "tolerance": "已嘗試，觀察中",
+      "note": "12/24 首次記錄，與蛋同日吃。做法、份量、質地與反應未提供。",
+      "entries": [
+        {
+          "foodId": "green-bean",
+          "date": "2026-12-24",
+          "ingredients": "四季豆（其他配料未提供）",
+          "texture": "未提供",
+          "textureGroup": "未記錄",
+          "amount": "已吃，份量未提供",
+          "interest": "未提供",
+          "reaction": "未提供",
+          "score": null,
+          "evidence": []
+        }
+      ],
+      "dates": [
+        "2026-12-24"
+      ],
+      "observedDays": 1,
+      "daysAtLeast": 1,
+      "hasUndatedHistory": false,
+      "consecutiveDays": 1,
+      "score": null,
+      "feedbackDays": 0,
+      "evidence": [],
+      "textures": [
+        "未記錄"
+      ],
+      "latest": {
+        "foodId": "green-bean",
+        "date": "2026-12-24",
+        "ingredients": "四季豆（其他配料未提供）",
         "texture": "未提供",
         "textureGroup": "未記錄",
         "amount": "已吃，份量未提供",
@@ -3855,6 +3975,78 @@ window.FEEDING_DATA = {
       "reaction": "未提供",
       "score": null,
       "evidence": []
+    },
+    {
+      "foodId": "egg",
+      "date": "2026-12-24",
+      "ingredients": "蛋（其他配料未提供）",
+      "texture": "未提供",
+      "textureGroup": "未記錄",
+      "amount": "已吃，份量未提供",
+      "interest": "未提供",
+      "reaction": "未提供",
+      "score": null,
+      "evidence": []
+    },
+    {
+      "foodId": "green-bean",
+      "date": "2026-12-24",
+      "ingredients": "四季豆（其他配料未提供）",
+      "texture": "未提供",
+      "textureGroup": "未記錄",
+      "amount": "已吃，份量未提供",
+      "interest": "未提供",
+      "reaction": "未提供",
+      "score": null,
+      "evidence": []
+    },
+    {
+      "foodId": "pumpkin",
+      "date": "2026-12-25",
+      "ingredients": "南瓜（其他配料未提供）",
+      "texture": "未提供",
+      "textureGroup": "未記錄",
+      "amount": "已吃，份量未提供",
+      "interest": "未提供",
+      "reaction": "未提供",
+      "score": null,
+      "evidence": []
+    },
+    {
+      "foodId": "beef",
+      "date": "2026-12-25",
+      "ingredients": "牛肉（其他配料未提供）",
+      "texture": "未提供",
+      "textureGroup": "未記錄",
+      "amount": "已吃，份量未提供",
+      "interest": "未提供",
+      "reaction": "未提供",
+      "score": null,
+      "evidence": []
+    },
+    {
+      "foodId": "almond",
+      "date": "2026-12-25",
+      "ingredients": "杏仁（其他配料未提供）",
+      "texture": "未提供",
+      "textureGroup": "未記錄",
+      "amount": "已吃，份量未提供",
+      "interest": "未提供",
+      "reaction": "未提供",
+      "score": null,
+      "evidence": []
+    },
+    {
+      "foodId": "oats",
+      "date": "2026-12-25",
+      "ingredients": "燕麥（其他配料未提供）",
+      "texture": "未提供",
+      "textureGroup": "未記錄",
+      "amount": "已吃，份量未提供",
+      "interest": "未提供",
+      "reaction": "未提供",
+      "score": null,
+      "evidence": []
     }
   ],
   "allergies": {
@@ -3869,7 +4061,7 @@ window.FEEDING_DATA = {
   "planning": {
     "start": "2026-10-21",
     "end": "2027-05-21",
-    "referenceDate": "2026-12-22",
+    "referenceDate": "2026-12-26",
     "checkedDate": "2026-11-02",
     "scheduleStart": "2026-10-30",
     "readinessConfirmed": false,
