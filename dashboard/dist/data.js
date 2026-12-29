@@ -4,7 +4,7 @@ window.FEEDING_DATA = {
   "actualStartDate": "2026-10-21",
   "baselineReportedAt": "2026-10-29",
   "firstLogDate": "2026-10-21",
-  "asOf": "2026-12-27",
+  "asOf": "2026-12-29",
   "logDates": [
     "2026-10-21",
     "2026-10-22",
@@ -57,7 +57,8 @@ window.FEEDING_DATA = {
     "2026-12-24",
     "2026-12-25",
     "2026-12-26",
-    "2026-12-27"
+    "2026-12-27",
+    "2026-12-29"
   ],
   "categoryOrder": [
     "蛋白質",
@@ -422,7 +423,7 @@ window.FEEDING_DATA = {
       "daysAtLeast": 15,
       "hasUndatedHistory": false,
       "consecutiveDays": 3,
-      "score": 2.5139664804469275,
+      "score": 2.513661202185792,
       "feedbackDays": 2,
       "evidence": [
         {
@@ -1203,7 +1204,7 @@ window.FEEDING_DATA = {
       "baseline": false,
       "firstTriedDate": "2026-11-10",
       "tolerance": "已嘗試，觀察中",
-      "note": "11/10 首次記錄，是否更早吃過待補。家長回報 Nolan 很喜歡花椰菜；11/13、11/15、12/06 再次吃，共 4 天實吃紀錄；份量、質地與反應未提供。",
+      "note": "11/10 首次記錄，是否更早吃過待補。家長回報 Nolan 很喜歡花椰菜；11/13、11/15、12/06 再次吃，共 5 天實吃紀錄；份量、質地與反應未提供。 12/29 再次吃，份量、質地與反應未提供。",
       "entries": [
         {
           "foodId": "broccoli",
@@ -1257,19 +1258,32 @@ window.FEEDING_DATA = {
           "reaction": "未提供",
           "score": null,
           "evidence": []
+        },
+        {
+          "foodId": "broccoli",
+          "date": "2026-12-29",
+          "ingredients": "花椰菜（其他配料未提供）",
+          "texture": "未提供",
+          "textureGroup": "未記錄",
+          "amount": "已吃，份量未提供",
+          "interest": "未提供",
+          "reaction": "未提供",
+          "score": null,
+          "evidence": []
         }
       ],
       "dates": [
         "2026-11-10",
         "2026-11-13",
         "2026-11-15",
-        "2026-12-06"
+        "2026-12-06",
+        "2026-12-29"
       ],
-      "observedDays": 4,
-      "daysAtLeast": 4,
+      "observedDays": 5,
+      "daysAtLeast": 5,
       "hasUndatedHistory": false,
       "consecutiveDays": 1,
-      "score": 3.0000000000000004,
+      "score": 3,
       "feedbackDays": 1,
       "evidence": [
         {
@@ -1288,7 +1302,7 @@ window.FEEDING_DATA = {
       ],
       "latest": {
         "foodId": "broccoli",
-        "date": "2026-12-06",
+        "date": "2026-12-29",
         "ingredients": "花椰菜（其他配料未提供）",
         "texture": "未提供",
         "textureGroup": "未記錄",
@@ -1311,7 +1325,7 @@ window.FEEDING_DATA = {
       "baseline": false,
       "firstTriedDate": "2026-11-11",
       "tolerance": "已嘗試，觀察中",
-      "note": "11/11 首次記錄，是否更早吃過待補。11/12、11/13、11/17、11/22 再次吃，共 13 天，最長連續 3 天；份量、質地與反應未提供。 11/29 再次吃。11/29 餐後一陣子有水便和嘔吐，原因及與個別食材的關聯未確認。 11/23 吃蛋泥，份量與反應未提供。 12/01 家長回報 Nolan 不太喜歡蛋和紅蘿蔔泥的搭配。 12/03 吃少量蛋和紅蘿蔔，12/04 吃新鮮蛋泥。 12/07、12/12 再次吃蛋，份量、質地與反應未提供。 12/24 吃蛋加四季豆。",
+      "note": "11/11 首次記錄，是否更早吃過待補。11/12、11/13、11/17、11/22 再次吃，共 14 天，最長連續 3 天；份量、質地與反應未提供。 11/29 再次吃。11/29 餐後一陣子有水便和嘔吐，原因及與個別食材的關聯未確認。 11/23 吃蛋泥，份量與反應未提供。 12/01 家長回報 Nolan 不太喜歡蛋和紅蘿蔔泥的搭配。 12/03 吃少量蛋和紅蘿蔔，12/04 吃新鮮蛋泥。 12/07、12/12 再次吃蛋，份量、質地與反應未提供。 12/24 吃蛋加四季豆。 12/29 再次吃，份量、質地與反應未提供。",
       "entries": [
         {
           "foodId": "egg",
@@ -1468,6 +1482,18 @@ window.FEEDING_DATA = {
           "reaction": "未提供",
           "score": null,
           "evidence": []
+        },
+        {
+          "foodId": "egg",
+          "date": "2026-12-29",
+          "ingredients": "雞蛋（其他配料未提供）",
+          "texture": "未提供",
+          "textureGroup": "未記錄",
+          "amount": "已吃，份量未提供",
+          "interest": "未提供",
+          "reaction": "未提供",
+          "score": null,
+          "evidence": []
         }
       ],
       "dates": [
@@ -1483,10 +1509,11 @@ window.FEEDING_DATA = {
         "2026-12-04",
         "2026-12-07",
         "2026-12-12",
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-29"
       ],
-      "observedDays": 13,
-      "daysAtLeast": 13,
+      "observedDays": 14,
+      "daysAtLeast": 14,
       "hasUndatedHistory": false,
       "consecutiveDays": 3,
       "score": null,
@@ -1498,8 +1525,8 @@ window.FEEDING_DATA = {
       ],
       "latest": {
         "foodId": "egg",
-        "date": "2026-12-24",
-        "ingredients": "蛋（其他配料未提供）",
+        "date": "2026-12-29",
+        "ingredients": "雞蛋（其他配料未提供）",
         "texture": "未提供",
         "textureGroup": "未記錄",
         "amount": "已吃，份量未提供",
@@ -1597,7 +1624,7 @@ window.FEEDING_DATA = {
       "daysAtLeast": 4,
       "hasUndatedHistory": false,
       "consecutiveDays": 2,
-      "score": -2.624398775688675,
+      "score": -2.626035600032811,
       "feedbackDays": 3,
       "evidence": [
         {
@@ -2657,6 +2684,59 @@ window.FEEDING_DATA = {
         "foodId": "green-bean",
         "date": "2026-12-27",
         "ingredients": "四季豆（其他配料未提供）",
+        "texture": "未提供",
+        "textureGroup": "未記錄",
+        "amount": "已吃，份量未提供",
+        "interest": "未提供",
+        "reaction": "未提供",
+        "score": null,
+        "evidence": []
+      },
+      "attention": false
+    },
+    {
+      "id": "potato",
+      "name": "馬鈴薯",
+      "icon": "🥔",
+      "category": "碳水",
+      "aliases": [
+        "馬鈴薯"
+      ],
+      "baseline": false,
+      "firstTriedDate": "2026-12-29",
+      "tolerance": "已嘗試，觀察中",
+      "note": "12/29 首次記錄，做法、份量、質地與反應未提供。",
+      "entries": [
+        {
+          "foodId": "potato",
+          "date": "2026-12-29",
+          "ingredients": "馬鈴薯（其他配料未提供）",
+          "texture": "未提供",
+          "textureGroup": "未記錄",
+          "amount": "已吃，份量未提供",
+          "interest": "未提供",
+          "reaction": "未提供",
+          "score": null,
+          "evidence": []
+        }
+      ],
+      "dates": [
+        "2026-12-29"
+      ],
+      "observedDays": 1,
+      "daysAtLeast": 1,
+      "hasUndatedHistory": false,
+      "consecutiveDays": 1,
+      "score": null,
+      "feedbackDays": 0,
+      "evidence": [],
+      "textures": [
+        "未記錄"
+      ],
+      "latest": {
+        "foodId": "potato",
+        "date": "2026-12-29",
+        "ingredients": "馬鈴薯（其他配料未提供）",
         "texture": "未提供",
         "textureGroup": "未記錄",
         "amount": "已吃，份量未提供",
@@ -4174,6 +4254,42 @@ window.FEEDING_DATA = {
       "reaction": "未提供",
       "score": null,
       "evidence": []
+    },
+    {
+      "foodId": "egg",
+      "date": "2026-12-29",
+      "ingredients": "雞蛋（其他配料未提供）",
+      "texture": "未提供",
+      "textureGroup": "未記錄",
+      "amount": "已吃，份量未提供",
+      "interest": "未提供",
+      "reaction": "未提供",
+      "score": null,
+      "evidence": []
+    },
+    {
+      "foodId": "potato",
+      "date": "2026-12-29",
+      "ingredients": "馬鈴薯（其他配料未提供）",
+      "texture": "未提供",
+      "textureGroup": "未記錄",
+      "amount": "已吃，份量未提供",
+      "interest": "未提供",
+      "reaction": "未提供",
+      "score": null,
+      "evidence": []
+    },
+    {
+      "foodId": "broccoli",
+      "date": "2026-12-29",
+      "ingredients": "花椰菜（其他配料未提供）",
+      "texture": "未提供",
+      "textureGroup": "未記錄",
+      "amount": "已吃，份量未提供",
+      "interest": "未提供",
+      "reaction": "未提供",
+      "score": null,
+      "evidence": []
     }
   ],
   "allergies": {
@@ -4188,7 +4304,7 @@ window.FEEDING_DATA = {
   "planning": {
     "start": "2026-10-21",
     "end": "2027-05-21",
-    "referenceDate": "2026-12-27",
+    "referenceDate": "2026-12-29",
     "checkedDate": "2026-11-02",
     "scheduleStart": "2026-10-30",
     "readinessConfirmed": false,
