@@ -41,7 +41,7 @@ assert.equal(data.foods.find(f=>f.id==='beef').latest.reaction,'未提供');
 assert.equal(data.actualStartDate,'2026-10-21');
 assert.equal(data.firstLogDate,'2026-10-21');
 assert.equal((Date.parse(data.asOf)-Date.parse(data.actualStartDate))/86400000+1,70);
-assert.equal(data.logDates.length,53);
+assert.equal(data.logDates.length,54);
 assert.equal(data.foods.find(f=>f.id==='rice').daysAtLeast,4,'歷史三天與10/30共四天，不再額外重複相加');
 for(const id of ['rice','sweet-potato']){
   const food=data.foods.find(f=>f.id===id);
@@ -52,9 +52,9 @@ assert.equal(data.foods.find(f=>f.id==='avocado').observedDays,2,'耐受確認�
 assert.equal(data.foods.find(f=>f.id==='pumpkin').observedDays,15);
 assert.equal(data.foods.find(f=>f.id==='pumpkin').consecutiveDays,3);
 assert.equal(data.foods.find(f=>f.id==='oats').consecutiveDays,4);
-assert.equal(data.foods.find(f=>f.id==='oats').observedDays,19);
-assert.equal(data.foods.find(f=>f.id==='peanut').observedDays,8);
-assert.equal(data.foods.find(f=>f.id==='sesame').observedDays,2);
+assert.equal(data.foods.find(f=>f.id==='oats').observedDays,20);
+assert.equal(data.foods.find(f=>f.id==='peanut').observedDays,9);
+assert.equal(data.foods.find(f=>f.id==='sesame').observedDays,3);
 assert.equal(data.foods.find(f=>f.id==='salmon').observedDays,4);
 assert.equal(data.foods.find(f=>f.id==='green-bean').observedDays,2);
 assert.equal(data.foods.find(f=>f.id==='almond').observedDays,4);
