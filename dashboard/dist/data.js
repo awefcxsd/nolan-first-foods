@@ -4,7 +4,7 @@ window.FEEDING_DATA = {
   "actualStartDate": "2026-10-21",
   "baselineReportedAt": "2026-10-29",
   "firstLogDate": "2026-10-21",
-  "asOf": "2026-12-29",
+  "asOf": "2026-12-30",
   "logDates": [
     "2026-10-21",
     "2026-10-22",
@@ -59,7 +59,8 @@ window.FEEDING_DATA = {
     "2026-12-26",
     "2026-12-27",
     "2026-12-28",
-    "2026-12-29"
+    "2026-12-29",
+    "2026-12-30"
   ],
   "categoryOrder": [
     "蛋白質",
@@ -424,7 +425,7 @@ window.FEEDING_DATA = {
       "daysAtLeast": 15,
       "hasUndatedHistory": false,
       "consecutiveDays": 3,
-      "score": 2.513661202185792,
+      "score": 2.5135135135135136,
       "feedbackDays": 2,
       "evidence": [
         {
@@ -1218,7 +1219,7 @@ window.FEEDING_DATA = {
       "baseline": false,
       "firstTriedDate": "2026-11-10",
       "tolerance": "已嘗試，觀察中",
-      "note": "11/10 首次記錄，是否更早吃過待補。家長回報 Nolan 很喜歡花椰菜；11/13、11/15、12/06 再次吃，共 6 天實吃紀錄；份量、質地與反應未提供。 12/28、12/29 再次吃，份量、質地與反應未提供。",
+      "note": "11/10 首次記錄，是否更早吃過待補。家長回報 Nolan 很喜歡花椰菜；11/13、11/15、12/06 再次吃，共 7 天實吃紀錄；份量、質地與反應未提供。 12/28、12/29 再次吃，份量、質地與反應未提供。 12/30 再次吃，最長連續 3 天。",
       "entries": [
         {
           "foodId": "broccoli",
@@ -1296,6 +1297,18 @@ window.FEEDING_DATA = {
           "reaction": "未提供",
           "score": null,
           "evidence": []
+        },
+        {
+          "foodId": "broccoli",
+          "date": "2026-12-30",
+          "ingredients": "花椰菜（其他配料未提供）",
+          "texture": "未提供",
+          "textureGroup": "未記錄",
+          "amount": "已吃，份量未提供",
+          "interest": "未提供",
+          "reaction": "未提供",
+          "score": null,
+          "evidence": []
         }
       ],
       "dates": [
@@ -1304,12 +1317,13 @@ window.FEEDING_DATA = {
         "2026-11-15",
         "2026-12-06",
         "2026-12-28",
-        "2026-12-29"
+        "2026-12-29",
+        "2026-12-30"
       ],
-      "observedDays": 6,
-      "daysAtLeast": 6,
+      "observedDays": 7,
+      "daysAtLeast": 7,
       "hasUndatedHistory": false,
-      "consecutiveDays": 2,
+      "consecutiveDays": 3,
       "score": 3,
       "feedbackDays": 1,
       "evidence": [
@@ -1329,7 +1343,7 @@ window.FEEDING_DATA = {
       ],
       "latest": {
         "foodId": "broccoli",
-        "date": "2026-12-29",
+        "date": "2026-12-30",
         "ingredients": "花椰菜（其他配料未提供）",
         "texture": "未提供",
         "textureGroup": "未記錄",
@@ -1651,7 +1665,7 @@ window.FEEDING_DATA = {
       "daysAtLeast": 4,
       "hasUndatedHistory": false,
       "consecutiveDays": 2,
-      "score": -2.626035600032811,
+      "score": -2.6268087136269678,
       "feedbackDays": 3,
       "evidence": [
         {
@@ -2034,7 +2048,7 @@ window.FEEDING_DATA = {
       "baseline": false,
       "firstTriedDate": "2026-11-30",
       "tolerance": "已嘗試，觀察中",
-      "note": "11/30 至 12/02 連續吃 3 天，12/10、12/18 再次吃，共 5 天。品牌、成分、份量、質地與反應未提供。",
+      "note": "11/30 至 12/02 連續吃 3 天，12/10、12/18 再次吃，共 6 天。品牌、成分、份量、質地與反應未提供。 12/30 再次吃。",
       "entries": [
         {
           "foodId": "yogurt",
@@ -2095,6 +2109,18 @@ window.FEEDING_DATA = {
           "reaction": "未提供",
           "score": null,
           "evidence": []
+        },
+        {
+          "foodId": "yogurt",
+          "date": "2026-12-30",
+          "ingredients": "優格（其他配料未提供）",
+          "texture": "未提供",
+          "textureGroup": "未記錄",
+          "amount": "已吃，份量未提供",
+          "interest": "未提供",
+          "reaction": "未提供",
+          "score": null,
+          "evidence": []
         }
       ],
       "dates": [
@@ -2102,10 +2128,11 @@ window.FEEDING_DATA = {
         "2026-12-01",
         "2026-12-02",
         "2026-12-10",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-30"
       ],
-      "observedDays": 5,
-      "daysAtLeast": 5,
+      "observedDays": 6,
+      "daysAtLeast": 6,
       "hasUndatedHistory": false,
       "consecutiveDays": 3,
       "score": null,
@@ -2116,7 +2143,7 @@ window.FEEDING_DATA = {
       ],
       "latest": {
         "foodId": "yogurt",
-        "date": "2026-12-18",
+        "date": "2026-12-30",
         "ingredients": "優格（其他配料未提供）",
         "texture": "未提供",
         "textureGroup": "未記錄",
@@ -2284,7 +2311,7 @@ window.FEEDING_DATA = {
       "baseline": false,
       "firstTriedDate": "2026-12-07",
       "tolerance": "已嘗試，觀察中",
-      "note": "12/07 首次記錄，至 12/09 連續吃 3 天。份量、質地與反應未提供。 12/27 再次吃，共 4 天。",
+      "note": "12/07 首次記錄，至 12/09 連續吃 3 天。份量、質地與反應未提供。 12/27 再次吃，共 5 天。 12/30 再次吃。",
       "entries": [
         {
           "foodId": "salmon",
@@ -2333,16 +2360,29 @@ window.FEEDING_DATA = {
           "reaction": "未提供",
           "score": null,
           "evidence": []
+        },
+        {
+          "foodId": "salmon",
+          "date": "2026-12-30",
+          "ingredients": "鮭魚（其他配料未提供）",
+          "texture": "未提供",
+          "textureGroup": "未記錄",
+          "amount": "已吃，份量未提供",
+          "interest": "未提供",
+          "reaction": "未提供",
+          "score": null,
+          "evidence": []
         }
       ],
       "dates": [
         "2026-12-07",
         "2026-12-08",
         "2026-12-09",
-        "2026-12-27"
+        "2026-12-27",
+        "2026-12-30"
       ],
-      "observedDays": 4,
-      "daysAtLeast": 4,
+      "observedDays": 5,
+      "daysAtLeast": 5,
       "hasUndatedHistory": false,
       "consecutiveDays": 3,
       "score": null,
@@ -2353,7 +2393,7 @@ window.FEEDING_DATA = {
       ],
       "latest": {
         "foodId": "salmon",
-        "date": "2026-12-27",
+        "date": "2026-12-30",
         "ingredients": "鮭魚（其他配料未提供）",
         "texture": "未提供",
         "textureGroup": "未記錄",
@@ -2758,7 +2798,7 @@ window.FEEDING_DATA = {
       "baseline": false,
       "firstTriedDate": "2026-12-28",
       "tolerance": "已嘗試，觀察中",
-      "note": "12/28 首次記錄，12/29 再次吃，連續 2 天，做法、份量、質地與反應未提供。",
+      "note": "12/28 首次記錄，12/29、12/30 再次吃，連續 3 天，做法、份量、質地與反應未提供。",
       "entries": [
         {
           "foodId": "potato",
@@ -2783,16 +2823,29 @@ window.FEEDING_DATA = {
           "reaction": "未提供",
           "score": null,
           "evidence": []
+        },
+        {
+          "foodId": "potato",
+          "date": "2026-12-30",
+          "ingredients": "馬鈴薯（其他配料未提供）",
+          "texture": "未提供",
+          "textureGroup": "未記錄",
+          "amount": "已吃，份量未提供",
+          "interest": "未提供",
+          "reaction": "未提供",
+          "score": null,
+          "evidence": []
         }
       ],
       "dates": [
         "2026-12-28",
-        "2026-12-29"
+        "2026-12-29",
+        "2026-12-30"
       ],
-      "observedDays": 2,
-      "daysAtLeast": 2,
+      "observedDays": 3,
+      "daysAtLeast": 3,
       "hasUndatedHistory": false,
-      "consecutiveDays": 2,
+      "consecutiveDays": 3,
       "score": null,
       "feedbackDays": 0,
       "evidence": [],
@@ -2801,7 +2854,7 @@ window.FEEDING_DATA = {
       ],
       "latest": {
         "foodId": "potato",
-        "date": "2026-12-29",
+        "date": "2026-12-30",
         "ingredients": "馬鈴薯（其他配料未提供）",
         "texture": "未提供",
         "textureGroup": "未記錄",
@@ -4409,6 +4462,54 @@ window.FEEDING_DATA = {
       "foodId": "oats",
       "date": "2026-12-29",
       "ingredients": "燕麥（其他配料未提供）",
+      "texture": "未提供",
+      "textureGroup": "未記錄",
+      "amount": "已吃，份量未提供",
+      "interest": "未提供",
+      "reaction": "未提供",
+      "score": null,
+      "evidence": []
+    },
+    {
+      "foodId": "potato",
+      "date": "2026-12-30",
+      "ingredients": "馬鈴薯（其他配料未提供）",
+      "texture": "未提供",
+      "textureGroup": "未記錄",
+      "amount": "已吃，份量未提供",
+      "interest": "未提供",
+      "reaction": "未提供",
+      "score": null,
+      "evidence": []
+    },
+    {
+      "foodId": "broccoli",
+      "date": "2026-12-30",
+      "ingredients": "花椰菜（其他配料未提供）",
+      "texture": "未提供",
+      "textureGroup": "未記錄",
+      "amount": "已吃，份量未提供",
+      "interest": "未提供",
+      "reaction": "未提供",
+      "score": null,
+      "evidence": []
+    },
+    {
+      "foodId": "salmon",
+      "date": "2026-12-30",
+      "ingredients": "鮭魚（其他配料未提供）",
+      "texture": "未提供",
+      "textureGroup": "未記錄",
+      "amount": "已吃，份量未提供",
+      "interest": "未提供",
+      "reaction": "未提供",
+      "score": null,
+      "evidence": []
+    },
+    {
+      "foodId": "yogurt",
+      "date": "2026-12-30",
+      "ingredients": "優格（其他配料未提供）",
       "texture": "未提供",
       "textureGroup": "未記錄",
       "amount": "已吃，份量未提供",
